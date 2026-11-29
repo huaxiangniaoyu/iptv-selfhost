@@ -1,12 +1,12 @@
 {
   "total": 13147,
-  "alive": 8031,
+  "alive": 7998,
   "cn_channels": 150,
   "foreign_channels": 150,
   "total_output": 300,
-  "dead": 5116,
-  "duration": 5.0,
-  "timestamp": "2026-11-29 14:48:02",
+  "dead": 5149,
+  "duration": 1087.3,
+  "timestamp": "2026-11-30 01:11:20",
   "fastest_cn": "ABTV Bariloche",
-  "fastest_foreign": "ABC WDIO-DT (1080p)"
+  "fastest_foreign": "A&R Canal (720p)"
 }
