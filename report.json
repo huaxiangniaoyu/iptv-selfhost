@@ -1,12 +1,12 @@
 {
-  "total": 13148,
-  "alive": 7963,
+  "total": 12999,
+  "alive": 7930,
   "cn_channels": 150,
   "foreign_channels": 150,
   "total_output": 300,
-  "dead": 5185,
-  "duration": 31.4,
-  "timestamp": "2026-12-01 23:26:35",
+  "dead": 5069,
+  "duration": 1176.3,
+  "timestamp": "2026-12-02 22:06:38",
   "fastest_cn": "ABTV Bariloche",
-  "fastest_foreign": "5AAB TV (720p) [Not 24/7]"
+  "fastest_foreign": "ABN Bible Movies Channel (720p)"
 }
