@@ -1,12 +1,12 @@
 {
-  "total": 13107,
-  "alive": 7972,
+  "total": 13166,
+  "alive": 8039,
   "cn_channels": 150,
   "foreign_channels": 150,
   "total_output": 300,
-  "dead": 5135,
-  "duration": 1.4,
-  "timestamp": "2026-12-07 00:56:01",
+  "dead": 5127,
+  "duration": 1102.9,
+  "timestamp": "2026-12-07 15:44:57",
   "fastest_cn": "ABTV Bariloche",
-  "fastest_foreign": "24 Horas Catalunya (720p)"
+  "fastest_foreign": "ABN Andhra Jyoti (1080p)"
 }
