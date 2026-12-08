@@ -1,12 +1,12 @@
 {
-  "total": 13166,
-  "alive": 8039,
+  "total": 13016,
+  "alive": 8026,
   "cn_channels": 150,
   "foreign_channels": 150,
   "total_output": 300,
-  "dead": 5127,
-  "duration": 1.1,
-  "timestamp": "2026-12-08 05:37:47",
+  "dead": 4990,
+  "duration": 1130.2,
+  "timestamp": "2026-12-08 18:51:16",
   "fastest_cn": "ABTV Bariloche",
-  "fastest_foreign": "ABN Andhra Jyoti (1080p)"
+  "fastest_foreign": "ABN Bible Movies Channel (720p)"
 }
