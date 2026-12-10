@@ -1,12 +1,12 @@
 {
-  "total": 13023,
-  "alive": 8060,
+  "total": 12961,
+  "alive": 8006,
   "cn_channels": 150,
   "foreign_channels": 150,
   "total_output": 300,
-  "dead": 4963,
-  "duration": 1143.5,
-  "timestamp": "2026-12-10 07:36:23",
+  "dead": 4955,
+  "duration": 21.8,
+  "timestamp": "2026-12-10 22:00:21",
   "fastest_cn": "ABTV Bariloche",
   "fastest_foreign": "ABN TV India (540p)"
 }
