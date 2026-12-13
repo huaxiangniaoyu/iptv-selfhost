@@ -51,18 +51,18 @@ https://live.264788.xyz/channel/shanxiweishi?streamid=eeb7d60ca6e0db131ea7a092a3
 # ---- 广东 (7) ----
 #EXTINF:-1 tvg-id="" tvg-name="广东体育" tvg-logo="" group-title="卫视频道·广东",广东体育
 http://cdn2.163189.xyz/live/gdty/stream.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="广东珠江" tvg-logo="" group-title="卫视频道·广东",广东珠江
-http://38.75.136.137:98/gslb/dsdqpub/gdzja.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="" tvg-name="广东民生" tvg-logo="" group-title="卫视频道·广东",广东民生
 http://38.75.136.137:98/gslb/dsdqpub/gdgga.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="" tvg-name="广东新闻" tvg-logo="" group-title="卫视频道·广东",广东新闻
-http://38.75.136.137:98/gslb/dsdqpub/gdxw.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="" tvg-name="广东珠江" tvg-logo="" group-title="卫视频道·广东",广东珠江
+http://38.75.136.137:98/gslb/dsdqpub/gdzja.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="" tvg-name="大湾区卫视" tvg-logo="" group-title="卫视频道·广东",大湾区卫视
 http://38.75.136.137:98/gslb/dsdqpub/nfws.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="" tvg-name="广东卫视" tvg-logo="" group-title="卫视频道·广东",广东卫视
-http://38.75.136.137:98/gslb/dsdqpub/gdwshd.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="" tvg-name="广东新闻" tvg-logo="" group-title="卫视频道·广东",广东新闻
+http://38.75.136.137:98/gslb/dsdqpub/gdxw.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="" tvg-name="深圳卫视" tvg-logo="" group-title="卫视频道·广东",深圳卫视
 http://38.75.136.137:98/gslb/dsdqpub/szwshd.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="" tvg-name="广东卫视" tvg-logo="" group-title="卫视频道·广东",广东卫视
+http://38.75.136.137:98/gslb/dsdqpub/gdwshd.m3u8?auth=testpub
 # ---- 广西 (3) ----
 #EXTINF:-1 tvg-id="" tvg-name="广西国际" tvg-logo="" group-title="卫视频道·广西",广西国际
 http://192.151.150.154/live/gxgj.m3u8
@@ -91,9 +91,9 @@ http://38.75.136.137:98/gslb/dsdqpub/hawshd.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="" tvg-name="浙江卫视" tvg-logo="" group-title="卫视频道·浙江",浙江卫视
 http://38.75.136.137:98/gslb/dsdqpub/zjwshd.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="" tvg-name="浙江经济" tvg-logo="" group-title="卫视频道·浙江",浙江经济
-http://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8
+https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8?
 #EXTINF:-1 tvg-id="" tvg-name="浙江国际" tvg-logo="" group-title="卫视频道·浙江",浙江国际
-http://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8
+https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="浙江数码时代" tvg-logo="" group-title="卫视频道·浙江",浙江数码时代
 http://ali-m-l.cztv.com/channels/lantian/channel12/720p.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="浙江钱江" tvg-logo="" group-title="卫视频道·浙江",浙江钱江
@@ -229,10 +229,10 @@ http://ali-m-l.cztv.com/channels/lantian/channel009/1080p.m3u8
 http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8?zzhed#http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="庆元新闻综合" tvg-logo="" group-title="地方台·浙江",庆元新闻综合
 http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8?fbl=
-#EXTINF:-1 tvg-id="" tvg-name="余姚新闻综合" tvg-logo="" group-title="地方台·浙江",余姚新闻综合
-http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="云和新闻综合" tvg-logo="" group-title="地方台·浙江",云和新闻综合
 http://l.cztvcloud.com/channels/lantian/SXyunhe1/720p.m3u8?zzhed
+#EXTINF:-1 tvg-id="" tvg-name="余姚新闻综合" tvg-logo="" group-title="地方台·浙江",余姚新闻综合
+http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8?cWlkPSZzPTg3OWMwYmMyZDMzYTFhZGY3NDQxMjgyYTg1MmUzNTY0JmVzPTE3MDY2Nzc4NzMmdXVpZD0yMjdiY2MzNGNiNGY0MThlYjRiY2IxYzcwNmZjODNkMS02NzQ3NDY2NyZ2PTImYXM9MCZjZG5leF9pZD10eF9waG9uZV9saXZl
 #EXTINF:-1 tvg-id="" tvg-name="上虞新闻综合" tvg-logo="" group-title="地方台·浙江",上虞新闻综合
 http://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8?zzhed
 #EXTINF:-1 tvg-id="" tvg-name="开化新闻综合" tvg-logo="" group-title="地方台·浙江",开化新闻综合
@@ -344,14 +344,14 @@ http://15.204.246.24:8080/DiscoveryKidsHD/index.m3u8
 http://74.91.26.218:82/live/cctv16hd.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CCTV-9 (576i)" tvg-logo="" group-title="娱乐频道",CCTV-9 (576i)
 https://xykt-fix.github.io/Y77.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="CCTV-5" tvg-logo="" group-title="娱乐频道",CCTV-5
-http://107.150.60.122/live/cctv5hd.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CCTV-6" tvg-logo="" group-title="娱乐频道",CCTV-6
 http://69.30.245.50/live/cctv6.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="CCTV-10" tvg-logo="" group-title="娱乐频道",CCTV-10
-http://69.30.245.50/live/cctv10.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CCTV-5" tvg-logo="" group-title="娱乐频道",CCTV-5
+http://107.150.60.122/live/cctv5hd.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CCTV-15" tvg-logo="" group-title="娱乐频道",CCTV-15
 http://198.204.228.26/live/cctv15hd.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CCTV-10" tvg-logo="" group-title="娱乐频道",CCTV-10
+http://69.30.245.50/live/cctv10.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CCTV-1 HD (1080p)" tvg-logo="" group-title="娱乐频道",CCTV-1 HD (1080p)
 http://69.30.245.50/live/cctv1.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CCTV-11" tvg-logo="" group-title="娱乐频道",CCTV-11
@@ -360,10 +360,10 @@ http://198.204.228.26/live/cctv11hd.m3u8
 http://38.75.136.137:98/gslb/dsdqbv/cctv12hd.m3u8?auth=test20251009
 #EXTINF:-1 tvg-id="" tvg-name="CCTV-17" tvg-logo="" group-title="娱乐频道",CCTV-17
 http://38.75.136.137:98/gslb/dsdqbv/cctv17hd.m3u8?auth=test20251009
-#EXTINF:-1 tvg-id="" tvg-name="CCTV-7" tvg-logo="" group-title="娱乐频道",CCTV-7
-http://69.30.245.50/live/cctv7.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CCTV-9" tvg-logo="" group-title="娱乐频道",CCTV-9
 http://192.151.150.154/live/cctv9hd.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CCTV-7" tvg-logo="" group-title="娱乐频道",CCTV-7
+http://69.30.245.50/live/cctv7.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CCTV-14" tvg-logo="" group-title="娱乐频道",CCTV-14
 http://204.12.221.218:8181/3m1080p/cctv14.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CCTV-13" tvg-logo="" group-title="娱乐频道",CCTV-13
@@ -460,6 +460,8 @@ https://mcncdndigital.com/WorldPunjabiTV/livestream/playlist.m3u8
 https://stream.arcast.com.ar/envivo/castv/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Chefi.ro HD (1080i)" tvg-logo="" group-title="娱乐频道",Chefi.ro HD (1080i)
 https://live77cdn2.antenaplay.ro/live2_aws4_sdi13/live2_aws4_sdi13_5000k.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Radio Punto Rojo 89.7 FM Guayaquil (1080p)" tvg-logo="" group-title="娱乐频道",Radio Punto Rojo 89.7 FM Guayaquil (1080p)
+https://video.makrodigital.com/radiopuntorojo/radiopuntorojo/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Stingray Everything '80s (1080p)" tvg-logo="" group-title="娱乐频道",Stingray Everything '80s (1080p)
 https://lotus.stingray.com/manifest/ose-128ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="ABN China (720p)" tvg-logo="" group-title="娱乐频道",ABN China (720p)
@@ -574,8 +576,6 @@ https://d3k8wzt41aflvx.cloudfront.net/RAIScuola/Live.m3u8
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/t18/t18-dm.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="China en Vivo (1080p)" tvg-logo="" group-title="娱乐频道",China en Vivo (1080p)
 https://fastlive.cctvplus.com/out/v1/e5288609a5e946c2882c797ef969b826/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Jeevan TV (576p)" tvg-logo="" group-title="娱乐频道",Jeevan TV (576p)
-https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/JeevanTV.m3u8
 # ---- 北欧 (16) ----
 #EXTINF:-1 tvg-id="" tvg-name="CCTV Kunnamkulam (720p) [Not 24/7]" tvg-logo="" group-title="娱乐频道·北欧",CCTV Kunnamkulam (720p) [Not 24/7]
 https://96vd9q4kyxq7-hls-live.5centscdn.com/livestream/f25aeb3e9210967d546a077de6e105e4.sdp/chunks.m3u8
