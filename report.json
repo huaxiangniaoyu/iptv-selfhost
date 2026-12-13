@@ -1,12 +1,12 @@
 {
   "total": 12937,
-  "alive": 7953,
+  "alive": 7977,
   "cn_channels": 150,
   "foreign_channels": 150,
   "total_output": 300,
-  "dead": 4984,
-  "duration": 21.4,
-  "timestamp": "2026-12-12 09:25:50",
+  "dead": 4960,
+  "duration": 1074.5,
+  "timestamp": "2026-12-13 08:14:10",
   "fastest_cn": "ABTV Bariloche",
-  "fastest_foreign": "3CatInfo (1080p)"
+  "fastest_foreign": "ABN Bible Movies Channel (720p)"
 }
