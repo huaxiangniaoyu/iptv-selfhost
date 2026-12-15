@@ -1,12 +1,12 @@
 {
-  "total": 13010,
-  "alive": 8021,
+  "total": 13083,
+  "alive": 8088,
   "cn_channels": 150,
   "foreign_channels": 150,
   "total_output": 300,
-  "dead": 4989,
-  "duration": 1089.8,
-  "timestamp": "2026-12-14 14:33:56",
+  "dead": 4995,
+  "duration": 28.7,
+  "timestamp": "2026-12-15 12:47:55",
   "fastest_cn": "ABTV Bariloche",
   "fastest_foreign": "A News (1080p)"
 }
