@@ -1,12 +1,12 @@
 {
   "total": 13102,
-  "alive": 8140,
+  "alive": 8139,
   "cn_channels": 150,
   "foreign_channels": 150,
   "total_output": 300,
-  "dead": 4962,
-  "duration": 36.8,
-  "timestamp": "2026-12-19 12:41:13",
+  "dead": 4963,
+  "duration": 17.5,
+  "timestamp": "2026-12-19 21:58:30",
   "fastest_cn": "ABTV Bariloche",
   "fastest_foreign": "5AAB TV (720p) [Not 24/7]"
 }
