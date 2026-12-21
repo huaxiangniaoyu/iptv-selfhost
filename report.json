@@ -1,12 +1,12 @@
 {
-  "total": 13084,
-  "alive": 8096,
+  "total": 13152,
+  "alive": 8124,
   "cn_channels": 150,
   "foreign_channels": 150,
   "total_output": 300,
-  "dead": 4988,
-  "duration": 1036.6,
-  "timestamp": "2026-12-21 04:10:46",
+  "dead": 5028,
+  "duration": 32.5,
+  "timestamp": "2026-12-21 12:57:52",
   "fastest_cn": "CCTV Kunnamkulam (720p) [Not 24/7]",
   "fastest_foreign": "A News (1080p)"
 }
