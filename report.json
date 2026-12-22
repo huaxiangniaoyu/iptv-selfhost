@@ -1,12 +1,12 @@
 {
-  "total": 13151,
-  "alive": 7348,
+  "total": 13156,
+  "alive": 8055,
   "cn_channels": 150,
   "foreign_channels": 150,
   "total_output": 300,
-  "dead": 4678,
-  "duration": 1217.9,
-  "timestamp": "2026-12-22 14:33:04",
+  "dead": 5101,
+  "duration": 191.2,
+  "timestamp": "2026-12-23 00:07:50",
   "fastest_cn": "ABTV Bariloche",
-  "fastest_foreign": "ABN Andhra Jyoti (1080p)"
+  "fastest_foreign": "ABN China (720p)"
 }
