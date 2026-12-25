@@ -92603,5 +92603,20 @@
     "alive": true,
     "ts": 1798213013.1842384,
     "rt": 0.401
+  },
+  "ch1-179822424.ts?ctyun_app=wjtv&ctyun_stream=ch1&ctyun_rate=0.000": {
+    "alive": false,
+    "ts": 1798233210.7051256,
+    "rt": 9999
+  },
+  "ch1-179822426.ts?ctyun_app=wjtv&ctyun_stream=ch1&ctyun_rate=0.000": {
+    "alive": false,
+    "ts": 1798233210.7119894,
+    "rt": 9999
+  },
+  "ch1-179822425.ts?ctyun_app=wjtv&ctyun_stream=ch1&ctyun_rate=0.000": {
+    "alive": false,
+    "ts": 1798233210.7119327,
+    "rt": 9999
   }
 }
