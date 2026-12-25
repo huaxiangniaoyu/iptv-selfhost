@@ -8441,8 +8441,8 @@
   },
   "https://streaming.28kanala.eus/hls/z.m3u8": {
     "alive": true,
-    "ts": 1798091090.7782693,
-    "rt": 1.405
+    "ts": 1798212989.561108,
+    "rt": 0.421
   },
   "https://30a-tv.com/feeds/xodglobal/30atv.m3u8": {
     "alive": true,
@@ -9870,9 +9870,9 @@
     "rt": 0.429
   },
   "https://edge.essastream.com/aiontelevision/playlist.m3u8": {
-    "alive": true,
-    "ts": 1798091091.072733,
-    "rt": 0.184
+    "alive": false,
+    "ts": 1798212989.8032691,
+    "rt": 9999
   },
   "https://fr.crystalweb.net:1936/aigaiotv/aigaiotv/playlist.m3u8": {
     "alive": true,
@@ -10851,8 +10851,8 @@
   },
   "https://video.makrodigital.com/americaestereoguayaquil/americaestereoguayaquil/playlist.m3u8": {
     "alive": true,
-    "ts": 1798091111.7560465,
-    "rt": 0.419
+    "ts": 1798213007.5952053,
+    "rt": 0.255
   },
   "https://ss2.tvrdomi.com:1936/ame47/ame47/playlist.m3u8": {
     "alive": false,
@@ -10861,8 +10861,8 @@
   },
   "https://video.makrodigital.com/americaestereoibarra/americaestereoibarra/playlist.m3u8": {
     "alive": true,
-    "ts": 1798091111.8331492,
-    "rt": 0.459
+    "ts": 1798213007.597744,
+    "rt": 0.249
   },
   "https://amc-amcespanol-1-us.lg.wurl.tv/playlist.m3u8": {
     "alive": false,
@@ -10871,8 +10871,8 @@
   },
   "https://video.makrodigital.com/americaestereoquito/americaestereoquito/playlist.m3u8": {
     "alive": true,
-    "ts": 1798091111.980649,
-    "rt": 0.4
+    "ts": 1798213007.608319,
+    "rt": 0.24
   },
   "https://live.gideo.video/americateve2/master.m3u8": {
     "alive": true,
@@ -10886,8 +10886,8 @@
   },
   "https://video.makrodigital.com/americaestereotulcan/americaestereotulcan/playlist.m3u8": {
     "alive": true,
-    "ts": 1798091112.174623,
-    "rt": 0.044
+    "ts": 1798213007.6656203,
+    "rt": 0.244
   },
   "https://amchls.wns.live/hls/stream.m3u8": {
     "alive": false,
@@ -11341,8 +11341,8 @@
   },
   "https://tvdatta.com:3578/live/antenaunolive.m3u8": {
     "alive": true,
-    "ts": 1798091112.2188828,
-    "rt": 0.326
+    "ts": 1798213007.846926,
+    "rt": 0.149
   },
   "https://cloudpro.servidoresdestream.com:8081/8010/index.m3u8": {
     "alive": true,
@@ -11506,8 +11506,8 @@
   },
   "https://streamtv2.elitecomunicacion.cloud:3628/live/arabitv2025live.m3u8": {
     "alive": true,
-    "ts": 1798091091.6550374,
-    "rt": 0.753
+    "ts": 1798212990.2169755,
+    "rt": 0.594
   },
   "http://istream.binarywaves.com:8081/hls/arabica/playlist.m3u8": {
     "alive": false,
@@ -12701,8 +12701,8 @@
   },
   "https://azt-mun.otteravision.com/azt/mun/mun.m3u8": {
     "alive": true,
-    "ts": 1798091091.9322584,
-    "rt": 0.274
+    "ts": 1798212990.4216752,
+    "rt": 0.095
   },
   "http://streamer02.nbo1.angani.co:1935/aviationtv/myStream/playlist.m3u8": {
     "alive": false,
@@ -12986,8 +12986,8 @@
   },
   "https://videostream.shockmedia.com.ar/hls/banivision/banivision.m3u8": {
     "alive": true,
-    "ts": 1798091092.183887,
-    "rt": 0.412
+    "ts": 1798212990.6714387,
+    "rt": 0.066
   },
   "https://tvsen5.aynaott.com/banglavision/index.m3u8": {
     "alive": false,
@@ -13606,7 +13606,7 @@
   },
   "https://liveingesta318.cdnmedia.tv/badalonatvlive/smil:live.smil/playlist.m3u8": {
     "alive": false,
-    "ts": 1798091092.2772772,
+    "ts": 1798212990.7424061,
     "rt": 9999
   },
   "http://media4.tripsmarter.com:1935/LiveTV/DTVHD/playlist.m3u8": {
@@ -15426,8 +15426,8 @@
   },
   "https://cloudvideo.servers10.com:8081/8004/index.m3u8": {
     "alive": true,
-    "ts": 1798091092.9509153,
-    "rt": 0.567
+    "ts": 1798212991.3783548,
+    "rt": 0.404
   },
   "https://cafefhls.wns.live/hls/stream.m3u8": {
     "alive": true,
@@ -15796,8 +15796,8 @@
   },
   "https://iptv.ixfo.com.ar:30443/live/C4POS/playlist.m3u8": {
     "alive": true,
-    "ts": 1798091093.0918982,
-    "rt": 1.451
+    "ts": 1798212991.508722,
+    "rt": 1.174
   },
   "https://videostream.shockmedia.com.ar:19360/canal5alfatvchepes/canal5alfatvchepes.m3u8": {
     "alive": false,
@@ -16216,8 +16216,8 @@
   },
   "https://nlb1-live.emitstream.com/hls/625csn5et2iszm9oze65/master.m3u8": {
     "alive": true,
-    "ts": 1798091093.1830769,
-    "rt": 0.551
+    "ts": 1798212991.6362214,
+    "rt": 0.41
   },
   "https://live.cn51hn.com/live/cn51.m3u8": {
     "alive": false,
@@ -16236,8 +16236,8 @@
   },
   "https://videos.canal56.com/directe/stream/index.m3u8": {
     "alive": true,
-    "ts": 1798091093.1855342,
-    "rt": 0.74
+    "ts": 1798212991.6610076,
+    "rt": 0.896
   },
   "https://183.bozztv.com/giatv/giatv-cnal70tv/cnal70tv/playlist.m3u8": {
     "alive": false,
@@ -18920,9 +18920,9 @@
     "rt": 0.594
   },
   "https://streamunoapp.com:3057/live/clarovisiontvlive.m3u8": {
-    "alive": true,
-    "ts": 1798091093.6970985,
-    "rt": 0.749
+    "alive": false,
+    "ts": 1798212992.34787,
+    "rt": 9999
   },
   "https://jmp2.uk/plu-5f15e3cccf49290007053c67.m3u8": {
     "alive": true,
@@ -19691,8 +19691,8 @@
   },
   "https://limited31.todostreaming.es/live/noroestetv-livestream.m3u8": {
     "alive": true,
-    "ts": 1798091094.0308921,
-    "rt": 0.804
+    "ts": 1798212992.4872289,
+    "rt": 0.525
   },
   "https://video0.rogohosting.com:19360/8006/8006.m3u8": {
     "alive": true,
@@ -20706,8 +20706,8 @@
   },
   "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/da821c24a59d4e57960497aeaca8fb33/index.m3u8": {
     "alive": true,
-    "ts": 1798091094.1390307,
-    "rt": 0.402
+    "ts": 1798212992.5570452,
+    "rt": 0.364
   },
   "https://cdn.pishow.tv/ott/live/34/master.m3u8": {
     "alive": true,
@@ -21836,8 +21836,8 @@
   },
   "https://fs.uplink.kz/dorama/mono.m3u8?token=onlinetv": {
     "alive": true,
-    "ts": 1798091094.5411406,
-    "rt": 1.017
+    "ts": 1798212992.9046628,
+    "rt": 0.72
   },
   "https://jmp2.uk/plu-62e951258a26d40007b3034c.m3u8": {
     "alive": true,
@@ -21876,7 +21876,7 @@
   },
   "https://drlivedr1hls.akamaized.net/hls/live/2113625/drlivedr1/master.m3u8": {
     "alive": false,
-    "ts": 1798091094.5442336,
+    "ts": 1798212992.9215376,
     "rt": 9999
   },
   "https://drlivedr2hls.akamaized.net/hls/live/2113623/drlivedr2/master.m3u8": {
@@ -21896,7 +21896,7 @@
   },
   "https://drlive03hls.akamaized.net/hls/live/2014190/drlive03/master.m3u8": {
     "alive": false,
-    "ts": 1798091094.544263,
+    "ts": 1798212992.9215624,
     "rt": 9999
   },
   "https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883008": {
@@ -23346,8 +23346,8 @@
   },
   "https://cloud.streamingconnect.tv/hls/estutele/estutele.m3u8": {
     "alive": true,
-    "ts": 1798091095.522093,
-    "rt": 0.549
+    "ts": 1798212993.7466233,
+    "rt": 0.409
   },
   "http://d029dcec.kazmazpaz.ru/iptv/GVR4V8HYAGBS5V/1098/manifest.m3u8": {
     "alive": false,
@@ -23876,8 +23876,8 @@
   },
   "https://amg12058-c15studio-amg12058c1-lg-us-5787.playouts.now.amagi.tv/playlist.m3u8": {
     "alive": true,
-    "ts": 1798091095.5953362,
-    "rt": 0.26
+    "ts": 1798212993.767329,
+    "rt": 0.304
   },
   "http://15.204.246.24:8080/F10HD/index.m3u8": {
     "alive": false,
@@ -24721,8 +24721,8 @@
   },
   "https://video2.makrodigital.com/fmmundo/fmmundo/playlist.m3u8": {
     "alive": true,
-    "ts": 1798091112.4095237,
-    "rt": 0.41
+    "ts": 1798213007.9094465,
+    "rt": 0.257
   },
   "https://stream2.xdevel.com/video0s975817-1183/stream/playlist.m3u8": {
     "alive": true,
@@ -26316,8 +26316,8 @@
   },
   "https://amg09501-amg09501c1-klowdtv-us-2398.playouts.now.amagi.tv/playlist/amg09501-quester-gotraveler-klowdtvus/playlist.m3u8": {
     "alive": true,
-    "ts": 1798091097.4580662,
-    "rt": 0.267
+    "ts": 1798212995.246359,
+    "rt": 0.237
   },
   "https://bpgdlwwar3ze-hls-live.wmncdn.net/goodnews/live.stream/playlist.m3u8": {
     "alive": true,
@@ -28456,7 +28456,7 @@
   },
   "https://secure3.todostreaming.es/live/imastv-livestream.m3u8": {
     "alive": false,
-    "ts": 1798091098.7905147,
+    "ts": 1798212996.2418501,
     "rt": 9999
   },
   "https://tv.cdn.xsg.ge/imedihd/index.m3u8": {
@@ -28616,8 +28616,8 @@
   },
   "http://188.113.190.12/329/index.m3u8": {
     "alive": true,
-    "ts": 1798091099.0191038,
-    "rt": 0.445
+    "ts": 1798212996.4701722,
+    "rt": 0.43
   },
   "https://np.truestreamz.com/broadcaster/INDIGENOUSmob.stream/playlist.m3u8": {
     "alive": false,
@@ -28816,8 +28816,8 @@
   },
   "https://streamingtvi.gestec-video.com/hls/tvixa.m3u8": {
     "alive": true,
-    "ts": 1798091099.060838,
-    "rt": 0.692
+    "ts": 1798212996.7270367,
+    "rt": 0.49
   },
   "https://tv.arkeo.cl:1936/8002/8002/playlist.m3u8": {
     "alive": false,
@@ -31481,8 +31481,8 @@
   },
   "https://mdstrm.com/live-stream-playlist/58d191f07290fbb058025843.m3u8": {
     "alive": true,
-    "ts": 1798091112.5452206,
-    "rt": 0.677
+    "ts": 1798213007.966337,
+    "rt": 0.398
   },
   "https://v1.tustreaming.cl/melinkana/index.m3u8": {
     "alive": true,
@@ -31506,8 +31506,8 @@
   },
   "https://sv72.ecuaradiotv.net/lanuevatv/live/playlist.m3u8": {
     "alive": true,
-    "ts": 1798091112.5979779,
-    "rt": 0.492
+    "ts": 1798213007.9955711,
+    "rt": 0.316
   },
   "https://latamvdo.com:3626/hybrid/play.m3u8": {
     "alive": true,
@@ -31691,7 +31691,7 @@
   },
   "https://5c0956165db0b.streamlock.net:8090/directo/_definst_/lancelot.television/master.m3u8": {
     "alive": false,
-    "ts": 1798091100.8210366,
+    "ts": 1798212998.3342683,
     "rt": 9999
   },
   "https://cdn.streamlane.tv/hls/ltv/master.m3u8": {
@@ -31820,9 +31820,9 @@
     "rt": 0.207
   },
   "https://copacotf.desdeparaguay.net/latele/latele_py_alta/playlist.m3u8?admin=tvaccion": {
-    "alive": true,
-    "ts": 1798091100.821175,
-    "rt": 1.016
+    "alive": false,
+    "ts": 1798212998.3344045,
+    "rt": 9999
   },
   "https://5790d294af2dc.streamlock.net/latinatv/latinatv/chunklist.m3u8": {
     "alive": false,
@@ -33326,8 +33326,8 @@
   },
   "https://1601580044.rsc.cdn77.org/live/_jcn_/amlst:Mariavision/master.m3u8": {
     "alive": true,
-    "ts": 1798091102.934419,
-    "rt": 0.231
+    "ts": 1798212999.5506783,
+    "rt": 0.153
   },
   "http://200.7.219.221:8088/live/livetv/index.m3u8": {
     "alive": true,
@@ -34501,8 +34501,8 @@
   },
   "http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8": {
     "alive": true,
-    "ts": 1798091105.408197,
-    "rt": 1.553
+    "ts": 1798213001.6828108,
+    "rt": 1.002
   },
   "http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv2_2500/playlist.m3u8": {
     "alive": false,
@@ -34516,8 +34516,8 @@
   },
   "https://cdn4.skygo.mn/live/disk1/MIR/HLSv3-FTA/MIR.m3u8": {
     "alive": true,
-    "ts": 1798091105.6727953,
-    "rt": 1.476
+    "ts": 1798213001.8674088,
+    "rt": 0.99
   },
   "http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8": {
     "alive": true,
@@ -34676,7 +34676,7 @@
   },
   "https://rds3.desdeparaguay.net/mitv/mitv/playlist.m3u8": {
     "alive": false,
-    "ts": 1798091106.8049664,
+    "ts": 1798213002.494025,
     "rt": 9999
   },
   "https://jmp2.uk/plu-643814ef479f6400086ff043.m3u8": {
@@ -34716,8 +34716,8 @@
   },
   "https://streams2.sofast.tv/vglive-sk-462904/playlist.m3u8": {
     "alive": true,
-    "ts": 1798091107.032363,
-    "rt": 0.393
+    "ts": 1798213002.6853988,
+    "rt": 0.161
   },
   "https://5ca49f2417d90.streamlock.net/mnau/livestream/playlist.m3u8": {
     "alive": false,
@@ -34976,7 +34976,7 @@
   },
   "https://copacogen.desdeparaguay.net/monumentaltv/monumentaltv_alta/playlist.m3u8?admin=tvaccion": {
     "alive": false,
-    "ts": 1798091107.425715,
+    "ts": 1798213002.9403074,
     "rt": 9999
   },
   "https://tvextra-hls.b-cdn.net/moozdance/moozdance.m3u8": {
@@ -36001,8 +36001,8 @@
   },
   "https://stream-gtlc.telecentro.net.ar/hls/musictophls/0/playlist.m3u8": {
     "alive": false,
-    "ts": 1798091108.162327,
-    "rt": 0.715
+    "ts": 1798213003.717986,
+    "rt": 0.531
   },
   "https://goliveafrica.media:9998/live/62b3ffb71a3d6/index.m3u8": {
     "alive": false,
@@ -36281,7 +36281,7 @@
   },
   "https://nanduti.b-cdn.net/Source.m3u8": {
     "alive": false,
-    "ts": 1798091108.9022655,
+    "ts": 1798213004.7863588,
     "rt": 9999
   },
   "http://stream.mcquack.net/419/index.m3u8": {
@@ -43631,7 +43631,7 @@
   },
   "https://copacoradios.desdeparaguay.net/productivatv/productivatv_baja/playlist.m3u8?admin=nacion": {
     "alive": false,
-    "ts": 1798091111.440458,
+    "ts": 1798213007.4447286,
     "rt": 9999
   },
   "https://vcp.myplaytv.com/promar/promar/playlist.m3u8": {
@@ -44331,8 +44331,8 @@
   },
   "https://vdopanel.jlahozconsulting.com/p/3142/hybrid/play.m3u8": {
     "alive": true,
-    "ts": 1798091111.7297282,
-    "rt": 0.251
+    "ts": 1798213007.512143,
+    "rt": 0.153
   },
   "https://ms01.w24.at/R9/smil:liveeventR9.smil/playlist.m3u8": {
     "alive": true,
@@ -44531,8 +44531,8 @@
   },
   "https://cloudvideo.servers10.com:8081/8154/index.m3u8": {
     "alive": true,
-    "ts": 1798091112.2921648,
-    "rt": 0.544
+    "ts": 1798213007.8486147,
+    "rt": 0.306
   },
   "https://videostream.chileservidores.com:8081/chiloe1/index.m3u8": {
     "alive": true,
@@ -44606,8 +44606,8 @@
   },
   "http://190.107.232.9:8082/livestream/stream.m3u8": {
     "alive": true,
-    "ts": 1798091112.3812616,
-    "rt": 0.217
+    "ts": 1798213007.850584,
+    "rt": 0.146
   },
   "https://streamlov.alsolnet.com/radiofxnet/live/playlist.m3u8": {
     "alive": true,
@@ -46096,8 +46096,8 @@
   },
   "https://video.hostingcaaguazu.com:19360/regionaltv/regionaltv.m3u8": {
     "alive": true,
-    "ts": 1798091113.3159661,
-    "rt": 0.991
+    "ts": 1798213008.364164,
+    "rt": 0.742
   },
   "https://stream.streaming4u.hu/RegioPluszTV/index.m3u8": {
     "alive": false,
@@ -52096,7 +52096,7 @@
   },
   "https://live-embed.supertennix.hiway.media/restreamer/supertennix_client/gpu-a-c0-16/restreamer/outgest/aa3673f1-e178-44a9-a947-ef41db73211a/manifest.m3u8": {
     "alive": false,
-    "ts": 1798091115.216169,
+    "ts": 1798213010.6749995,
     "rt": 9999
   },
   "https://ss2.tvrdomi.com:1936/eradiofonicas/eradiofonicas/playlist.m3u8": {
@@ -52501,8 +52501,8 @@
   },
   "http://178.134.1.158:8081/t24/index.m3u8": {
     "alive": true,
-    "ts": 1798091115.3326814,
-    "rt": 0.39
+    "ts": 1798213010.9025514,
+    "rt": 0.337
   },
   "https://cdn.pishow.tv/ott/live/385/master.m3u8": {
     "alive": true,
@@ -53006,8 +53006,8 @@
   },
   "https://ingest2-video.streaming-pro.com/tele7_ABR/stream/playlist.m3u8": {
     "alive": true,
-    "ts": 1798091115.4125223,
-    "rt": 1.462
+    "ts": 1798213011.2970033,
+    "rt": 0.935
   },
   "https://live.tele7abc.ro/hls/stream/index.m3u8": {
     "alive": true,
@@ -53016,7 +53016,7 @@
   },
   "https://liveingesta118.cdnmedia.tv/teleamigatvlive/smil:dvrlive.smil/playlist.m3u8": {
     "alive": false,
-    "ts": 1798091115.4462838,
+    "ts": 1798213011.3112617,
     "rt": 9999
   },
   "http://uk4.streamingpulse.com:1935/TeleabruzzoTV/TeleabruzzoTV/playlist.m3u8": {
@@ -53246,7 +53246,7 @@
   },
   "https://liveingesta118.cdnmedia.tv/televidtvlive/smil:rtmp01.smil/playlist.m3u8": {
     "alive": false,
-    "ts": 1798091115.4898965,
+    "ts": 1798213011.326228,
     "rt": 9999
   },
   "https://5cbd3bc28341f.streamlock.net:444/teleacras/live/playlist.m3u8": {
@@ -53386,8 +53386,8 @@
   },
   "https://cdn4.skygo.mn/live/disk1/Telecafe/HLSv3-FTA/Telecafe.m3u8": {
     "alive": true,
-    "ts": 1798091115.5712452,
-    "rt": 1.226
+    "ts": 1798213011.4436429,
+    "rt": 1.406
   },
   "https://live.obslivestream.com/telecolormux/index.m3u8": {
     "alive": true,
@@ -54086,8 +54086,8 @@
   },
   "https://cloud.streamingconnect.tv/hls/telearanda/telearanda.m3u8": {
     "alive": true,
-    "ts": 1798091115.798301,
-    "rt": 0.551
+    "ts": 1798213011.5530038,
+    "rt": 0.41
   },
   "https://5e85d90130e77.streamlock.net/6028/6028/playlist.m3u8": {
     "alive": false,
@@ -55346,8 +55346,8 @@
   },
   "http://190.93.224.42/TNT-NOVELAS/index.m3u8": {
     "alive": true,
-    "ts": 1798091116.020129,
-    "rt": 0.332
+    "ts": 1798213011.8570466,
+    "rt": 0.263
   },
   "http://45.162.64.114/TNT_NOVELAS/index.m3u8": {
     "alive": false,
@@ -56906,8 +56906,8 @@
   },
   "https://video.hostingcaaguazu.com:19360/tvairepy/tvairepy.m3u8": {
     "alive": true,
-    "ts": 1798091116.6085496,
-    "rt": 0.949
+    "ts": 1798213012.3360522,
+    "rt": 0.613
   },
   "https://vcp3.myplaytv.com/tvandes/tvandes/playlist.m3u8": {
     "alive": false,
@@ -58986,7 +58986,7 @@
   },
   "https://5924d3ad0efcf.streamlock.net/riojatv/riojatvlive/playlist.m3u8": {
     "alive": false,
-    "ts": 1798091117.024708,
+    "ts": 1798213012.7602227,
     "rt": 9999
   },
   "https://tvr-2.lg.mncdn.com/tvr2/smil:tvr2.smil/playlist.m3u8": {
@@ -61361,8 +61361,8 @@
   },
   "https://ingest2-video.streaming-pro.com/votv/streaming_web/playlist.m3u8": {
     "alive": true,
-    "ts": 1798091117.652334,
-    "rt": 0.845
+    "ts": 1798213013.1268435,
+    "rt": 0.648
   },
   "https://vgtrkregion-reg.cdnvideo.ru/vgtrk/volgograd/russia1-hd/index.m3u8": {
     "alive": false,
@@ -62731,8 +62731,8 @@
   },
   "http://185.57.68.33/40/index.m3u8": {
     "alive": true,
-    "ts": 1798091118.022418,
-    "rt": 0.371
+    "ts": 1798213013.4687593,
+    "rt": 0.332
   },
   "https://live-evg5.tv360.bitel.com.pe/bitel/yurivisionSRT/playlist.m3u8": {
     "alive": true,
@@ -64746,8 +64746,8 @@
   },
   "http://45.167.1.138:8000/play/a00w": {
     "alive": true,
-    "ts": 1798091093.4053414,
-    "rt": 0.165
+    "ts": 1798212991.7922344,
+    "rt": 0.1
   },
   "http://23.237.104.106:8080/USA_COOKING/index.m3u8": {
     "alive": true,
@@ -64765,9 +64765,9 @@
     "rt": 0.072
   },
   "http://15.204.246.24:8080/DiscoveryWorldHD/index.m3u8": {
-    "alive": false,
-    "ts": 1798091094.445745,
-    "rt": 9999
+    "alive": true,
+    "ts": 1798212992.7260416,
+    "rt": 0.034
   },
   "https://cdn.qd.je/163189/ch5": {
     "alive": true,
@@ -64855,9 +64855,9 @@
     "rt": 9999
   },
   "http://15.204.246.24:8080/TNTHD/index.m3u8": {
-    "alive": false,
-    "ts": 1798091116.012213,
-    "rt": 9999
+    "alive": true,
+    "ts": 1798213011.8403592,
+    "rt": 0.018
   },
   "http://38.134.250.110:8000/play/a00n/index.m3u8": {
     "alive": false,
@@ -64996,8 +64996,8 @@
   },
   "http://45.171.64.30:6060/play/a007/index.m3u8": {
     "alive": true,
-    "ts": 1798091094.4298964,
-    "rt": 0.146
+    "ts": 1798212992.6984482,
+    "rt": 0.117
   },
   "http://181.224.200.5:2277/play/a00o/index.m3u8": {
     "alive": false,
@@ -65311,8 +65311,8 @@
   },
   "https://cdn.pishow.tv/ott/live/963/master.m3u8": {
     "alive": true,
-    "ts": 1798091092.9522383,
-    "rt": 0.23
+    "ts": 1798212991.4263735,
+    "rt": 1.271
   },
   "https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DMAX/CMAF/index.m3u8": {
     "alive": true,
@@ -65480,9 +65480,9 @@
     "rt": 9999
   },
   "http://15.204.246.24:8080/HBOPlusHD/index.m3u8": {
-    "alive": false,
-    "ts": 1798091097.8248289,
-    "rt": 9999
+    "alive": true,
+    "ts": 1798212995.4817889,
+    "rt": 0.033
   },
   "https://andro.mangeinde4.lat/checklist/androstreamlivees2.m3u8": {
     "alive": false,
@@ -65881,7 +65881,7 @@
   },
   "http://31.148.48.15/Avto_Plus/index.m3u8": {
     "alive": false,
-    "ts": 1798091091.8268175,
+    "ts": 1798212990.3221478,
     "rt": 9999
   },
   "http://31.148.48.15/A2/index.m3u8": {
@@ -66086,7 +66086,7 @@
   },
   "https://cdn-euronews.akamaized.net/live/eds/euronews-ru/25071/index.m3u8": {
     "alive": false,
-    "ts": 1798091095.558791,
+    "ts": 1798212993.7559679,
     "rt": 9999
   },
   "http://190.61.47.54:8000/play/a004/index.m3u8": {
@@ -67376,7 +67376,7 @@
   },
   "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/hbosignature.stream/chunks.m3u8": {
     "alive": false,
-    "ts": 1798091097.7251487,
+    "ts": 1798212995.4631438,
     "rt": 9999
   },
   "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/fx-key/chunks.m3u8": {
@@ -70966,7 +70966,7 @@
   },
   "https://5790d294af2dc.streamlock.net/yosoyturismotv/live/playlist.m3u8": {
     "alive": false,
-    "ts": 1798091116.3792815,
+    "ts": 1798213012.2232728,
     "rt": 9999
   },
   "http://88.212.7.14/live/test_tv_2_hungary_1200_atk/playlist.m3u8": {
@@ -71661,8 +71661,8 @@
   },
   "http://116.121.59.72:9981/stream/channel/75f703b52ec2465e4ed2934b98f0f77a": {
     "alive": true,
-    "ts": 1798091116.7248151,
-    "rt": 0.3
+    "ts": 1798213012.590616,
+    "rt": 0.346
   },
   "http://103.172.29.30:9991/stream/channel/a23a4ab90fe7569ced31e455b752ab51": {
     "alive": false,
@@ -71866,7 +71866,7 @@
   },
   "https://fta.ektv.in/live/144/144_0.m3u8": {
     "alive": false,
-    "ts": 1798091095.726466,
+    "ts": 1798212993.9039152,
     "rt": 9999
   },
   "https://fta.ektv.in/live/427/master.m3u8": {
@@ -72431,8 +72431,8 @@
   },
   "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/23.m3u8": {
     "alive": true,
-    "ts": 1798091095.0678463,
-    "rt": 0.343
+    "ts": 1798212993.4095452,
+    "rt": 0.273
   },
   "http://38.188.186.47:4000/play/a04n/index.m3u8": {
     "alive": false,
@@ -73246,8 +73246,8 @@
   },
   "https://cdn.pishow.tv/ott/live/227/master.m3u8": {
     "alive": true,
-    "ts": 1798091091.9648943,
-    "rt": 0.747
+    "ts": 1798212990.5099385,
+    "rt": 0.656
   },
   "http://181.119.177.253:8000/play/a03n/index.m3u8": {
     "alive": true,
@@ -73481,7 +73481,7 @@
   },
   "http://88.212.15.50/live/test_dom_kino/playlist.m3u8": {
     "alive": false,
-    "ts": 1798091094.534533,
+    "ts": 1798212992.8488948,
     "rt": 9999
   },
   "https://fta.ektv.in/live/592/master.m3u8": {
@@ -73961,7 +73961,7 @@
   },
   "http://88.212.15.50/live/test_muzyka_pervogo/playlist.m3u8": {
     "alive": false,
-    "ts": 1798091108.487896,
+    "ts": 1798213004.088923,
     "rt": 9999
   },
   "https://fta.ektv.in/live/158/master.m3u8": {
@@ -74326,7 +74326,7 @@
   },
   "http://176.118.197.101/Retro/index.m3u8": {
     "alive": false,
-    "ts": 1798091113.3333838,
+    "ts": 1798213008.397584,
     "rt": 9999
   },
   "https://mumbai-edge.smartplaytv.in/RTIndia/index.m3u8": {
@@ -75235,9 +75235,9 @@
     "rt": 0.186
   },
   "http://15.204.246.24:8080/HBOPOPHD/index.m3u8": {
-    "alive": false,
-    "ts": 1798091097.7094297,
-    "rt": 9999
+    "alive": true,
+    "ts": 1798212995.4616277,
+    "rt": 7.032
   },
   "http://146.59.253.52:8080/hindihitshd/index.m3u8": {
     "alive": true,
@@ -76565,9 +76565,9 @@
     "rt": 0.162
   },
   "http://15.204.246.24:8080/SonyMoviesHD/index.m3u8": {
-    "alive": false,
-    "ts": 1798091114.7233515,
-    "rt": 9999
+    "alive": true,
+    "ts": 1798213010.1103413,
+    "rt": 0.032
   },
   "http://109.169.87.42:8080/stream/18/index.m3u8": {
     "alive": false,
@@ -76851,8 +76851,8 @@
   },
   "https://h5cul1yar48um3t.wcetv.com/hls/cctv4.m3u8": {
     "alive": true,
-    "ts": 1798091093.4757843,
-    "rt": 0.148
+    "ts": 1798212991.9185197,
+    "rt": 0.189
   },
   "https://aka-live1050.delivery.roku.com/0c24a9ef-e9c3-485c-bf68-3f1ae5ef3e85/t2-origin/out/v1/live.m3u8": {
     "alive": true,
@@ -78586,8 +78586,8 @@
   },
   "https://cloud.streamingconnect.tv/hls/12tv/12tv2.m3u8": {
     "alive": true,
-    "ts": 1798091090.7700737,
-    "rt": 1.553
+    "ts": 1798212989.5415976,
+    "rt": 1.227
   },
   "https://rtvelivestream.rtve.es/rtvesec/24h/24h_main_dvr.m3u8": {
     "alive": true,
@@ -79871,7 +79871,7 @@
   },
   "http://181.78.61.202:8000/play/a02a": {
     "alive": false,
-    "ts": 1798091097.7547233,
+    "ts": 1798212995.473243,
     "rt": 9999
   },
   "https://amg00353-lionsgatestudios-amg00353c3-vizio-us-802.playouts.now.amagi.tv/playlist/amg00353-lionsgatetvfast-hersphere-vizious/playlist.m3u8": {
@@ -80201,8 +80201,8 @@
   },
   "https://stream.smotrim.ru/hls2/givc11_hd/playlist_4.m3u8": {
     "alive": true,
-    "ts": 1798091113.7944975,
-    "rt": 1.442
+    "ts": 1798213008.8503304,
+    "rt": 1.122
   },
   "https://stream.smotrim.ru/hls2/russia1_plus1/playlist_5.m3u8": {
     "alive": true,
@@ -82916,7 +82916,7 @@
   },
   "https://5f71743aa95e4.streamlock.net:1936/CanalcostaTV/endirecto/playlist.m3u8": {
     "alive": false,
-    "ts": 1798091093.337282,
+    "ts": 1798212991.764729,
     "rt": 9999
   },
   "https://5f71743aa95e4.streamlock.net:1936/Condavision/endirecto/playlist.m3u8": {
@@ -83071,8 +83071,8 @@
   },
   "http://200.59.191.177:8000/play/a0l5/index.m3u8": {
     "alive": true,
-    "ts": 1798091117.450274,
-    "rt": 0.241
+    "ts": 1798213012.9550712,
+    "rt": 0.159
   },
   "http://91.226.96.110:5555/tvpsport/index.m3u8": {
     "alive": true,
@@ -83251,8 +83251,8 @@
   },
   "https://tef.servertv.online:3268/live/teflive.m3u8": {
     "alive": true,
-    "ts": 1798091115.399567,
-    "rt": 0.619
+    "ts": 1798213011.2398465,
+    "rt": 0.393
   },
   "https://cdn.adesaplus.com/TV3/index.m3u8": {
     "alive": true,
@@ -84501,13 +84501,13 @@
   },
   "http://23.237.104.27:8080/USA_COMEDY_CENTRAL/index.m3u8": {
     "alive": true,
-    "ts": 1798091093.9264386,
-    "rt": 0.096
+    "ts": 1798212992.38616,
+    "rt": 0.089
   },
   "http://23.237.104.27:8080/USA_DISCOVERY/index.m3u8": {
     "alive": true,
-    "ts": 1798091094.3011372,
-    "rt": 0.049
+    "ts": 1798212992.6811051,
+    "rt": 0.045
   },
   "https://live.kpoptv.top/cdn/index.m3u8": {
     "alive": true,
@@ -84516,18 +84516,18 @@
   },
   "https://adultswim-vodlive.cdn.turner.com/live/aqua-teen/stream.m3u8": {
     "alive": true,
-    "ts": 1798091090.7922304,
-    "rt": 0.381
+    "ts": 1798212989.6161454,
+    "rt": 0.212
   },
   "http://186.33.57.100:8000/play/a2s8/index.m3u8": {
     "alive": true,
-    "ts": 1798091093.0804617,
-    "rt": 0.232
+    "ts": 1798212991.5068157,
+    "rt": 0.154
   },
   "http://186.33.57.100:8000/play/a2sy/index.m3u8": {
     "alive": true,
-    "ts": 1798091090.7731776,
-    "rt": 0.229
+    "ts": 1798212989.5592525,
+    "rt": 0.158
   },
   "http://186.33.57.100:8000/play/a2il/index.m3u8": {
     "alive": true,
@@ -84536,28 +84536,28 @@
   },
   "http://186.33.57.100:8000/play/a2sm/index.m3u8": {
     "alive": true,
-    "ts": 1798091091.742552,
-    "rt": 0.222
+    "ts": 1798212990.2435868,
+    "rt": 0.152
   },
   "http://186.33.57.100:8000/play/a25t/index.m3u8": {
-    "alive": false,
-    "ts": 1798091099.5617142,
-    "rt": 9999
+    "alive": true,
+    "ts": 1798212997.1671202,
+    "rt": 0.151
   },
   "https://turnerlive.warnermediacdn.com/hls/live/2023183/aseast/noslate/VIDEO_1_5128000.m3u8": {
     "alive": true,
-    "ts": 1798091090.7890086,
-    "rt": 0.312
+    "ts": 1798212989.6067555,
+    "rt": 0.198
   },
   "http://186.33.57.100:8000/play/a2o3/index.m3u8": {
     "alive": true,
-    "ts": 1798091094.5757685,
-    "rt": 0.22
+    "ts": 1798212993.0120015,
+    "rt": 0.15
   },
   "http://186.33.57.100:8000/play/a2oo/index.m3u8": {
     "alive": true,
-    "ts": 1798091096.0465827,
-    "rt": 0.23
+    "ts": 1798212994.0810258,
+    "rt": 0.156
   },
   "http://186.33.57.100:8000/play/a2sz/index.m3u8": {
     "alive": true,
@@ -84576,8 +84576,8 @@
   },
   "http://89.41.66.141:8000/tvdrochia": {
     "alive": true,
-    "ts": 1798091094.544366,
-    "rt": 0.428
+    "ts": 1798212992.9216545,
+    "rt": 0.32
   },
   "http://186.33.57.100:8000/play/a2q0/index.m3u8": {
     "alive": true,
@@ -84591,8 +84591,8 @@
   },
   "http://185.121.1.163:8083/Bollywood/index.m3u8": {
     "alive": true,
-    "ts": 1798091092.8559127,
-    "rt": 0.224
+    "ts": 1798212991.3192427,
+    "rt": 0.187
   },
   "http://46.149.222.219:18002/polsathd": {
     "alive": false,
@@ -84626,8 +84626,8 @@
   },
   "https://alfat7-q.com:5443/alsona/streams/096709129419176949609301.m3u8": {
     "alive": true,
-    "ts": 1798091091.173262,
-    "rt": 0.683
+    "ts": 1798212989.8705847,
+    "rt": 0.551
   },
   "http://46.149.222.219:18002/tv4hd": {
     "alive": false,
@@ -84651,13 +84651,13 @@
   },
   "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/apara/apara.m3u8": {
     "alive": true,
-    "ts": 1798091090.7843504,
-    "rt": 1.049
+    "ts": 1798212989.6029322,
+    "rt": 0.921
   },
   "https://luuchieu.truyenhinhso.vn/media/live/EC0F7C1B237EB60327827853/index.m3u8": {
     "alive": true,
-    "ts": 1798091091.547602,
-    "rt": 1.255
+    "ts": 1798212990.1425595,
+    "rt": 1.413
   },
   "https://meietv.eglisemeiemali.org/hls/meie.m3u8": {
     "alive": true,
@@ -84891,8 +84891,8 @@
   },
   "https://nimble.tuyapro.es/saltv/tv/playlist.m3u8": {
     "alive": true,
-    "ts": 1798091113.8429313,
-    "rt": 0.643
+    "ts": 1798213008.9442408,
+    "rt": 0.343
   },
   "https://zzytv.ddns.net/stream/Sky-Sports-Football-HD.ts": {
     "alive": false,
@@ -85036,8 +85036,8 @@
   },
   "https://cdnlivevlc.codev8.net/canaltorremolinoslive/smil:channel1.smil/playlist.m3u8": {
     "alive": true,
-    "ts": 1798091116.2951448,
-    "rt": 0.351
+    "ts": 1798213012.0671875,
+    "rt": 0.206
   },
   "https://nimble.tuyapro.es/app/tv/playlist.m3u8": {
     "alive": true,
@@ -85116,8 +85116,8 @@
   },
   "https://tv.mediacp.eu/hls/ahoratv/ahoratv.m3u8": {
     "alive": true,
-    "ts": 1798091091.0021517,
-    "rt": 0.481
+    "ts": 1798212989.7169163,
+    "rt": 0.3
   },
   "https://live.antenna-tv.com/70s/index.m3u8": {
     "alive": true,
@@ -85916,8 +85916,8 @@
   },
   "https://ingest3-video.streaming-pro.com/tac12_ABR/stream/playlist.m3u8": {
     "alive": true,
-    "ts": 1798091115.338106,
-    "rt": 0.4
+    "ts": 1798213010.934898,
+    "rt": 0.259
   },
   "https://wer.hopslan.com/tele5X/index.m3u8": {
     "alive": false,
@@ -85986,38 +85986,38 @@
   },
   "https://canalsur.streamseguro.com/hls/canalsur-master.m3u8": {
     "alive": true,
-    "ts": 1798091093.33176,
-    "rt": 0.182
+    "ts": 1798212991.761907,
+    "rt": 0.179
   },
   "http://92.83.151.161:8808/play/a053/index.m3u8": {
     "alive": false,
-    "ts": 1798091091.856859,
+    "ts": 1798212990.3959527,
     "rt": 9999
   },
   "http://92.83.151.161:8808/play/a049/index.m3u8": {
     "alive": false,
-    "ts": 1798091091.9137564,
+    "ts": 1798212990.4092727,
     "rt": 9999
   },
   "https://tv.sunnahmediagroupe.com/index.m3u8": {
-    "alive": true,
-    "ts": 1798091090.7979305,
-    "rt": 0.468
+    "alive": false,
+    "ts": 1798212989.6199715,
+    "rt": 9999
   },
   "https://tv.phil.rocks/live/stream.m3u8": {
     "alive": true,
-    "ts": 1798091093.517867,
-    "rt": 0.662
+    "ts": 1798212991.9623656,
+    "rt": 0.53
   },
   "https://7.innovatestream.pe:19360/cnctv/cnctv.m3u8": {
     "alive": true,
-    "ts": 1798091093.7341847,
-    "rt": 0.413
+    "ts": 1798212992.3673778,
+    "rt": 0.155
   },
   "https://video-eu1.streamerr.co/hls/s64029a8fdf/live.m3u8": {
     "alive": true,
-    "ts": 1798091094.8347533,
-    "rt": 1.053
+    "ts": 1798212993.2496471,
+    "rt": 0.515
   },
   "http://92.83.151.161:8808/play/a041/index.m3u8": {
     "alive": false,
@@ -86041,8 +86041,8 @@
   },
   "http://186.33.57.100:8000/play/a2cl/index.m3u8": {
     "alive": true,
-    "ts": 1798091094.8700213,
-    "rt": 0.222
+    "ts": 1798212993.2568862,
+    "rt": 0.153
   },
   "http://92.83.151.161:8808/play/a052/index.m3u8": {
     "alive": false,
@@ -86051,13 +86051,13 @@
   },
   "https://micanal.ovh/livestreams/349.MH2YEGDCHBVR.m3u8": {
     "alive": true,
-    "ts": 1798091093.470774,
-    "rt": 0.668
+    "ts": 1798212991.8921862,
+    "rt": 0.346
   },
   "http://181.78.211.244:8000/play/a0a2/index.m3u8": {
     "alive": true,
-    "ts": 1798091097.434458,
-    "rt": 0.234
+    "ts": 1798212995.240746,
+    "rt": 0.139
   },
   "http://92.83.151.161:8808/play/a050/index.m3u8": {
     "alive": false,
@@ -86066,18 +86066,18 @@
   },
   "https://tv.riahstudio.com/live.m3u8": {
     "alive": true,
-    "ts": 1798091113.3453805,
-    "rt": 0.153
+    "ts": 1798213008.399334,
+    "rt": 0.063
   },
   "https://vdo6.instainternet.com:3950/live/uzbtmfpnlive.m3u8": {
     "alive": true,
-    "ts": 1798091102.831261,
-    "rt": 0.297
+    "ts": 1798212999.5303557,
+    "rt": 0.151
   },
   "https://vs20.live.opencaster.com/masnetwork_695ba32a/index.m3u8": {
     "alive": true,
-    "ts": 1798091103.1289515,
-    "rt": 0.287
+    "ts": 1798212999.681674,
+    "rt": 0.154
   },
   "http://92.83.151.161:8808/play/a042/index.m3u8": {
     "alive": false,
@@ -86086,48 +86086,48 @@
   },
   "https://server.asilivehd.com/live/nortvisi.m3u8": {
     "alive": true,
-    "ts": 1798091110.017088,
-    "rt": 0.335
+    "ts": 1798213006.23559,
+    "rt": 0.156
   },
   "https://video.misistemareseller.com:3027/live/ecuastereotvlive.m3u8": {
     "alive": true,
-    "ts": 1798091094.8247774,
-    "rt": 0.697
+    "ts": 1798212993.242041,
+    "rt": 0.525
   },
   "http://186.33.57.100:8000/play/a19l/index.m3u8": {
     "alive": true,
-    "ts": 1798091113.6267462,
-    "rt": 0.235
+    "ts": 1798213008.6716685,
+    "rt": 0.179
   },
   "https://video.compuwebecuador.com:3672/live/onlineeclive.m3u8": {
     "alive": true,
-    "ts": 1798091112.8193622,
-    "rt": 0.37
+    "ts": 1798213007.9970644,
+    "rt": 0.192
   },
   "http://186.33.57.100:8000/play/a22c/index.m3u8": {
     "alive": true,
-    "ts": 1798091113.68557,
-    "rt": 0.224
+    "ts": 1798213008.6730528,
+    "rt": 0.155
   },
   "https://iptv.mediavisionlive.in/jalworld/mvtv/playlist.m3u8": {
     "alive": true,
-    "ts": 1798091103.5417354,
-    "rt": 0.542
+    "ts": 1798213000.002337,
+    "rt": 0.375
   },
   "http://186.33.57.100:8000/play/a2bd/index.m3u8": {
     "alive": true,
-    "ts": 1798091115.3814676,
-    "rt": 0.225
+    "ts": 1798213011.1597898,
+    "rt": 0.151
   },
   "http://45.224.97.181:9999/Teleamazonas/index.m3u8": {
     "alive": true,
-    "ts": 1798091115.491443,
-    "rt": 0.219
+    "ts": 1798213011.3463707,
+    "rt": 0.144
   },
   "http://186.33.57.100:8000/play/a19k/index.m3u8": {
     "alive": true,
-    "ts": 1798091116.7231205,
-    "rt": 0.22
+    "ts": 1798213012.4552827,
+    "rt": 0.153
   },
   "https://fs.uplink.kz/bridge_classic/mono.m3u8?token=onlinetv": {
     "alive": false,
@@ -86136,8 +86136,8 @@
   },
   "https://stream.oromar.tv/hls/oromartv_hi/index.m3u8": {
     "alive": true,
-    "ts": 1798091110.3271723,
-    "rt": 0.59
+    "ts": 1798213006.3914,
+    "rt": 0.482
   },
   "https://stream1.antenaplay.ro/promo/nhl-12-1312/chunklist.m3u8": {
     "alive": true,
@@ -86146,12 +86146,12 @@
   },
   "http://88.212.7.14/live/wsport_atk/index.m3u8": {
     "alive": true,
-    "ts": 1798091117.6570678,
-    "rt": 0.294
+    "ts": 1798213013.1822882,
+    "rt": 0.226
   },
   "https://online.hechosecuador.com:5443/WebRTCApp/streams/Rocafuerte.m3u8": {
     "alive": false,
-    "ts": 1798091112.8810868,
+    "ts": 1798213008.1660478,
     "rt": 9999
   },
   "http://92.83.151.161:8808/play/a054/index.m3u8": {
@@ -86161,57 +86161,57 @@
   },
   "https://rpn.bozztv.com/ses/tvge/tvge.smil/playlist.m3u8": {
     "alive": true,
-    "ts": 1798091116.7974088,
-    "rt": 0.322
+    "ts": 1798213012.6079957,
+    "rt": 0.07
   },
   "https://hls01ns.antenaplay.ro/hls/tvr-1-hd/index.m3u8": {
     "alive": true,
-    "ts": 1798091116.9432652,
-    "rt": 0.651
+    "ts": 1798213012.67809,
+    "rt": 0.42
   },
   "https://hls02ns.antenaplay.ro/hls/tvr-2-hd/index.m3u8": {
     "alive": true,
-    "ts": 1798091116.9457767,
-    "rt": 0.651
+    "ts": 1798213012.7528875,
+    "rt": 0.429
   },
   "https://hls01ns.antenaplay.ro/hls/tvr-3-sd/index.m3u8": {
     "alive": true,
-    "ts": 1798091116.9953551,
-    "rt": 0.661
+    "ts": 1798213012.7587612,
+    "rt": 0.425
   },
   "http://138.201.201.47/playlist.php?id=belsattv": {
-    "alive": true,
-    "ts": 1798091092.8348114,
-    "rt": 1.466
+    "alive": false,
+    "ts": 1798212991.2855442,
+    "rt": 9999
   },
   "https://srt01.logicahost.com.br/kc_eutv/index.m3u8": {
     "alive": true,
-    "ts": 1798091095.584072,
-    "rt": 0.782
+    "ts": 1798212993.7643595,
+    "rt": 0.606
   },
   "https://edge20.vedge.infomaniak.com/livecast/ik:33dm08/manifest.m3u8": {
     "alive": true,
-    "ts": 1798091115.116899,
-    "rt": 1.605
+    "ts": 1798213010.5151744,
+    "rt": 0.811
   },
   "https://hls.midibus.kinxcdn.com/live/ch_19b36d47/19b81079d4dfc4f7/playlist.m3u8": {
     "alive": true,
-    "ts": 1798091117.6912072,
-    "rt": 1.295
+    "ts": 1798213013.3356717,
+    "rt": 1.525
   },
   "http://194.213.121.1:4321/udp/228.0.0.19:1234": {
     "alive": false,
-    "ts": 1798091103.650028,
+    "ts": 1798213000.034447,
     "rt": 9999
   },
   "http://31.148.48.15/Bridge_TV_Dance/index.m3u8": {
     "alive": false,
-    "ts": 1798091092.8882556,
+    "ts": 1798212991.3500643,
     "rt": 9999
   },
   "http://31.148.48.15/KBS_World/index.m3u8": {
     "alive": false,
-    "ts": 1798091099.8574998,
+    "ts": 1798212997.4508224,
     "rt": 9999
   },
   "ch1-179685284.ts?ctyun_app=wjtv&ctyun_stream=ch1&ctyun_rate=0.000": {
@@ -86246,18 +86246,18 @@
   },
   "https://movil.ejeserver.com/live/atvcol.m3u8": {
     "alive": true,
-    "ts": 1798091091.8188617,
-    "rt": 0.223
+    "ts": 1798212990.2784636,
+    "rt": 0.208
   },
   "https://squirrel.cdn.plenitas.pro/bomcine/hls/master.m3u8": {
     "alive": true,
-    "ts": 1798091092.8648648,
-    "rt": 0.285
+    "ts": 1798212991.3226666,
+    "rt": 0.164
   },
   "https://beyaztv-live.daioncdn.net/beyaztv/beyaztv.m3u8": {
     "alive": true,
-    "ts": 1798091092.852933,
-    "rt": 0.552
+    "ts": 1798212991.301992,
+    "rt": 0.391
   },
   "https://edge.teveo.net/live/AeABOlYHoQDRhjDuzE8yZuPnxYgy8KguQj3-RcKWFrJe5mP5_c8G23Jd-F0S87B3iFD1wUWAna7a3xsv51YUYPQdL1TbVkViD4q-usyf3VZoGdqRlA/playlist.m3u8": {
     "alive": false,
@@ -86281,8 +86281,8 @@
   },
   "http://185.121.1.163:8083/THTMusic/index.m3u8": {
     "alive": true,
-    "ts": 1798091095.8513017,
-    "rt": 0.447
+    "ts": 1798212994.0308046,
+    "rt": 0.374
   },
   "https://fs.uplink.kz/da_vinci/mono.m3u8?token=onlinetv": {
     "alive": false,
@@ -86296,13 +86296,13 @@
   },
   "https://dash2.antik.sk/live/test_ectv_hd_1200/playlist.m3u8": {
     "alive": true,
-    "ts": 1798091095.0926821,
-    "rt": 0.734
+    "ts": 1798212993.5898967,
+    "rt": 0.491
   },
   "http://185.121.1.163:8083/Kinoteatr/index.m3u8": {
     "alive": true,
-    "ts": 1798091100.3564165,
-    "rt": 0.224
+    "ts": 1798212997.845786,
+    "rt": 0.188
   },
   "https://fs.uplink.kz/kinosvidanie/mono.m3u8?token=onlinetv": {
     "alive": false,
@@ -86311,33 +86311,33 @@
   },
   "https://kamemetv.co.ke/hls/ktv.m3u8": {
     "alive": true,
-    "ts": 1798091099.7066169,
-    "rt": 0.664
+    "ts": 1798212997.2885811,
+    "rt": 0.67
   },
   "http://185.121.1.163:8083/NasheNovoeKino/index.m3u8": {
     "alive": true,
-    "ts": 1798091108.9045565,
-    "rt": 0.224
+    "ts": 1798213005.0435135,
+    "rt": 0.188
   },
   "http://milliy.tv/hls/index.m3u8": {
     "alive": false,
-    "ts": 1798091104.084348,
+    "ts": 1798213000.3782308,
     "rt": 9999
   },
   "http://185.121.1.163:8083/Navo/index.m3u8": {
     "alive": true,
-    "ts": 1798091109.349421,
-    "rt": 0.224
+    "ts": 1798213005.5685508,
+    "rt": 0.187
   },
   "http://185.121.1.163:8083/OhotaRybalka/index.m3u8": {
     "alive": true,
-    "ts": 1798091110.1046083,
-    "rt": 0.227
+    "ts": 1798213006.3366766,
+    "rt": 0.652
   },
   "https://ventdelnord.tv:8080/mola/directe.m3u8": {
     "alive": true,
-    "ts": 1798091107.1486602,
-    "rt": 1.013
+    "ts": 1798213002.8467436,
+    "rt": 0.729
   },
   "https://s121.ipcamlive.com/streams/79kaqwjr2vmz4enfw/stream.m3u8": {
     "alive": true,
@@ -86346,23 +86346,23 @@
   },
   "https://server.asilivehd.com/live/canal4tv.m3u8": {
     "alive": true,
-    "ts": 1798091113.8966925,
-    "rt": 0.339
+    "ts": 1798213009.1069598,
+    "rt": 0.124
   },
   "https://tv.streamingmedia.com.co/live/salsa-latina-fm/index.m3u8": {
     "alive": false,
-    "ts": 1798091113.8618443,
+    "ts": 1798213009.0304208,
     "rt": 9999
   },
   "https://squirrel.cdn.plenitas.pro/squirrel-es/hls/master.m3u8": {
     "alive": true,
-    "ts": 1798091114.7475402,
-    "rt": 0.273
+    "ts": 1798213010.1632404,
+    "rt": 0.155
   },
   "https://tvstreaming.albpo.com/memfs/18dd99fc-d98e-41ad-b5e8-03f2d7f98bdb.m3u8": {
     "alive": true,
-    "ts": 1798091115.5677586,
-    "rt": 0.23
+    "ts": 1798213011.438727,
+    "rt": 0.114
   },
   "https://edge.teveo.net/live/AeABzztR4HGO7DDwh76zg0m4PVY0CpPGiRVg5Ni5F0D18guUzoddtPfttbSg2rP9G1MvpIHXAS_RP8FjlMZNiD6tVF5bcTHDS9mhxpanRfPaY1ufAQ/playlist.m3u8": {
     "alive": false,
@@ -86381,18 +86381,18 @@
   },
   "https://eu1.servers10.com:8081/teleandes/index.m3u8": {
     "alive": false,
-    "ts": 1798091115.510673,
+    "ts": 1798213011.3488498,
     "rt": 9999
   },
   "https://videostreaming2.vsgtech.co:3470/live/canaltvnlive.m3u8": {
     "alive": true,
-    "ts": 1798091116.8761902,
-    "rt": 0.27
+    "ts": 1798213012.653967,
+    "rt": 0.19
   },
   "https://tv191.radyotelekom.com.tr:3612/stream/play.m3u8": {
     "alive": true,
-    "ts": 1798091116.2973847,
-    "rt": 0.698
+    "ts": 1798213012.0991514,
+    "rt": 0.554
   },
   "https://fs.uplink.kz/v_gostyah_u_skazki/mono.m3u8?token=onlinetv": {
     "alive": false,
@@ -86401,7 +86401,7 @@
   },
   "https://movil.ejeserver.com/live/veotv.m3u8": {
     "alive": false,
-    "ts": 1798091117.4908676,
+    "ts": 1798213013.012716,
     "rt": 9999
   },
   "https://fs.uplink.kz/viju_tv1000_action/mono.m3u8?token=onlinetv": {
@@ -86411,8 +86411,8 @@
   },
   "https://ventdelnord.tv:8080/hls/directe.m3u8": {
     "alive": true,
-    "ts": 1798091117.4518054,
-    "rt": 0.963
+    "ts": 1798213012.9979796,
+    "rt": 0.451
   },
   "http://163.61.226.31:9981/stream/channelid/1547127176?profile=pass": {
     "alive": false,
@@ -86426,7 +86426,7 @@
   },
   "http://31.148.48.15/Kinopokaz/index.m3u8": {
     "alive": false,
-    "ts": 1798091099.8740675,
+    "ts": 1798212997.452587,
     "rt": 9999
   },
   "http://flussonic.linkintel.ru/gulli_girl/index.m3u8": {
@@ -86436,22 +86436,22 @@
   },
   "http://31.148.48.15/Rodnoe_kino/index.m3u8": {
     "alive": false,
-    "ts": 1798091113.564888,
+    "ts": 1798213008.491039,
     "rt": 9999
   },
   "http://31.148.48.15/Rizhiy/index.m3u8": {
     "alive": false,
-    "ts": 1798091113.8026252,
+    "ts": 1798213008.870648,
     "rt": 9999
   },
   "http://31.148.48.15/Zdorovoe_TV/index.m3u8": {
     "alive": false,
-    "ts": 1798091118.040139,
+    "ts": 1798213013.471754,
     "rt": 9999
   },
   "http://31.148.48.15/Zhivaya_Planeta/index.m3u8": {
     "alive": false,
-    "ts": 1798091118.0722933,
+    "ts": 1798213013.4894617,
     "rt": 9999
   },
   "ch1-179695765.ts?ctyun_app=wjtv&ctyun_stream=ch1&ctyun_rate=0.000": {
@@ -86651,8 +86651,8 @@
   },
   "https://video.makrodigital.com/radiopuntorojo/radiopuntorojo/playlist.m3u8": {
     "alive": true,
-    "ts": 1798091112.8367207,
-    "rt": 0.044
+    "ts": 1798213008.15466,
+    "rt": 0.023
   },
   "https://video.compuwebecuador.com:3844/stream/play.m3u8": {
     "alive": true,
@@ -86781,33 +86781,33 @@
   },
   "https://directo.huelvatv.com/memfs/fea7d645-d064-45ca-ae1e-31e4fdde255c.m3u8": {
     "alive": true,
-    "ts": 1798091098.427377,
-    "rt": 0.489
+    "ts": 1798212995.8781643,
+    "rt": 0.363
   },
   "https://media.g1tv.co.kr/live/_definst_/tv.stream/playlist.m3u8": {
     "alive": true,
-    "ts": 1798091097.9220448,
-    "rt": 1.097
+    "ts": 1798212995.7171915,
+    "rt": 1.306
   },
   "https://jmp2.uk/plu-6245c03922d9d4000760d205.m3u8": {
     "alive": true,
-    "ts": 1798091111.0765939,
-    "rt": 0.679
+    "ts": 1798213007.2550776,
+    "rt": 0.711
   },
   "https://jmp2.uk/plu-681ba2ad93d3d19bcab47433.m3u8": {
     "alive": true,
-    "ts": 1798091109.3479028,
-    "rt": 0.669
+    "ts": 1798213005.5606067,
+    "rt": 0.675
   },
   "https://tvs.kasumay.international/hls/radiomulhouse.m3u8": {
     "alive": true,
-    "ts": 1798091116.7182062,
-    "rt": 0.734
+    "ts": 1798213012.4141757,
+    "rt": 0.345
   },
   "https://tvs.kasumay.international/hls/radioalsace.m3u8": {
     "alive": true,
-    "ts": 1798091116.6675284,
-    "rt": 0.782
+    "ts": 1798213012.3723946,
+    "rt": 0.38
   },
   "ch1-179708704.ts?ctyun_app=wjtv&ctyun_stream=ch1&ctyun_rate=0.000": {
     "alive": false,
@@ -86841,17 +86841,17 @@
   },
   "https://ca1.buximedia.com/coa/alkalema/index.m3u8": {
     "alive": true,
-    "ts": 1798091091.1982744,
-    "rt": 0.319
+    "ts": 1798212989.8917654,
+    "rt": 0.159
   },
   "https://360tv-live.lg.mncdn.com/tv360_turkmedya/live.m3u8": {
     "alive": true,
-    "ts": 1798091090.781865,
-    "rt": 0.39
+    "ts": 1798212989.5750976,
+    "rt": 0.228
   },
   "https://jmp2.uk/stvp-USBD42000073E": {
     "alive": false,
-    "ts": 1798091090.7806478,
+    "ts": 1798212989.5631087,
     "rt": 9999
   },
   "http://edge01.cdn.omxx.net/live/ar/dz/xx/algerian_4kids/index.m3u8": {
@@ -86861,12 +86861,12 @@
   },
   "https://kanal24-live.lg.mncdn.com/kanal24_turkmedya/live.m3u8": {
     "alive": true,
-    "ts": 1798091090.7765794,
-    "rt": 0.296
+    "ts": 1798212989.560217,
+    "rt": 0.24
   },
   "https://b4u-bhojpuri.cdn.runn.tv/master.m3u8": {
     "alive": false,
-    "ts": 1798091091.9552197,
+    "ts": 1798212990.486675,
     "rt": 9999
   },
   "http://edge01.cdn.omxx.net/live/ar/dz/xx/bahia/index.m3u8": {
@@ -86876,7 +86876,7 @@
   },
   "https://stream.7info.net/live/7info/index.m3u8": {
     "alive": false,
-    "ts": 1798091090.7097173,
+    "ts": 1798212989.5367718,
     "rt": 9999
   },
   "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_hd/index.m3u8": {
@@ -86886,18 +86886,18 @@
   },
   "http://186.33.57.100:8000/play/a1xe/index.m3u8": {
     "alive": true,
-    "ts": 1798091092.9550583,
-    "rt": 0.223
+    "ts": 1798212991.486506,
+    "rt": 0.176
   },
   "https://mdstrm.com/live-stream-playlist/6287fda8ea3b8b397d1ca2ed.m3u8": {
-    "alive": false,
-    "ts": 1798091093.1495697,
-    "rt": 0.055
+    "alive": true,
+    "ts": 1798212991.5561805,
+    "rt": 0.712
   },
   "https://cdn.pishow.tv/ott/live/419/master.m3u8": {
     "alive": true,
-    "ts": 1798091092.041519,
-    "rt": 0.723
+    "ts": 1798212990.516395,
+    "rt": 2.164
   },
   "https://live.colatvromania.com/cinemaraton/manifest": {
     "alive": true,
@@ -86906,8 +86906,8 @@
   },
   "https://vivo.solumedia.com:19360/moreno953/moreno953.m3u8": {
     "alive": true,
-    "ts": 1798091093.7623045,
-    "rt": 0.268
+    "ts": 1798212992.3750174,
+    "rt": 0.112
   },
   "https://live.colatvromania.com/digianimalw/manifest": {
     "alive": true,
@@ -86916,7 +86916,7 @@
   },
   "http://141.94.193.53/Cool_HD/index.m3u8": {
     "alive": false,
-    "ts": 1798091094.0223367,
+    "ts": 1798212992.475087,
     "rt": 9999
   },
   "https://live.colatvromania.com/digilife/manifest": {
@@ -86926,13 +86926,13 @@
   },
   "https://r.il.cdn-redge.media/livehls/oil/freetv/live/a_plus/live.livx/playlist.m3u8": {
     "alive": true,
-    "ts": 1798091090.78546,
-    "rt": 1.566
+    "ts": 1798212989.6039066,
+    "rt": 1.254
   },
   "https://r.il.cdn-redge.media/livehls/oil/freetv/live/beautyz/live.livx/playlist.m3u8": {
     "alive": true,
-    "ts": 1798091092.3207636,
-    "rt": 1.074
+    "ts": 1798212990.7690716,
+    "rt": 0.74
   },
   "https://live.colatvromania.com/digiworld/manifest": {
     "alive": true,
@@ -86941,18 +86941,18 @@
   },
   "https://r.il.cdn-redge.media/livehls/oil/freetv/live/music24/live.livx/playlist.m3u8": {
     "alive": true,
-    "ts": 1798091093.5340545,
-    "rt": 1.509
+    "ts": 1798212992.1083765,
+    "rt": 1.148
   },
   "https://r.il.cdn-redge.media/livehls/oil/freetv/live/daily_drama/live.livx/playlist.m3u8": {
     "alive": true,
-    "ts": 1798091094.05057,
-    "rt": 1.544
+    "ts": 1798212992.4929025,
+    "rt": 1.036
   },
   "https://live.colatvromania.com/filmmania/manifest": {
-    "alive": true,
-    "ts": 1798091095.7825685,
-    "rt": 0.452
+    "alive": false,
+    "ts": 1798212993.9412518,
+    "rt": 0.017
   },
   "http://edge01.cdn.omxx.net/live/ar/ae/osn/fatafeat/index.m3u8": {
     "alive": false,
@@ -86961,38 +86961,38 @@
   },
   "http://170.83.16.50/FISH_TV/index.m3u8": {
     "alive": true,
-    "ts": 1798091095.7874627,
-    "rt": 0.328
+    "ts": 1798212993.976585,
+    "rt": 0.259
   },
   "https://r.il.cdn-redge.media/livehls/oil/freetv/live/fomo/live.livx/playlist.m3u8": {
     "alive": true,
-    "ts": 1798091095.8265347,
-    "rt": 0.9
+    "ts": 1798212994.023804,
+    "rt": 0.594
   },
   "http://141.94.193.53/HBO2_HD/index.m3u8": {
     "alive": false,
-    "ts": 1798091097.6026974,
+    "ts": 1798212995.4205503,
     "rt": 9999
   },
   "http://141.94.193.53/HBO_HD/index.m3u8": {
     "alive": false,
-    "ts": 1798091097.6681447,
+    "ts": 1798212995.459263,
     "rt": 9999
   },
   "https://parsa-tv.ya267961.workers.dev/Euro-Star": {
     "alive": true,
-    "ts": 1798091095.559001,
-    "rt": 0.982
+    "ts": 1798212993.756215,
+    "rt": 0.787
   },
   "http://141.94.193.53/HBO3_HD/index.m3u8": {
     "alive": false,
-    "ts": 1798091097.6097627,
+    "ts": 1798212995.427604,
     "rt": 9999
   },
   "https://r.il.cdn-redge.media/livehls/oil/freetv/live/feel_good/live.livx/playlist.m3u8": {
     "alive": true,
-    "ts": 1798091096.5696204,
-    "rt": 0.865
+    "ts": 1798212994.6242204,
+    "rt": 0.737
   },
   "http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_3/index.m3u8": {
     "alive": false,
@@ -87006,8 +87006,8 @@
   },
   "https://r.il.cdn-redge.media/livehls/oil/freetv/live/logi/live.livx/playlist.m3u8": {
     "alive": true,
-    "ts": 1798091101.8375516,
-    "rt": 0.864
+    "ts": 1798212998.5284667,
+    "rt": 0.718
   },
   "http://edge01.cdn.omxx.net/live/ar/ae/osn/mcm_top/index.m3u8": {
     "alive": false,
@@ -87016,23 +87016,23 @@
   },
   "https://r.il.cdn-redge.media/livehls/oil/freetv/live/karaoke/live.livx/playlist.m3u8": {
     "alive": true,
-    "ts": 1798091099.7803698,
-    "rt": 0.911
+    "ts": 1798212997.4003532,
+    "rt": 0.711
   },
   "https://mbccbp.coreit.co.kr/cj_live/myStream.sdp/playlist.m3u8": {
     "alive": true,
-    "ts": 1798091097.8720121,
-    "rt": 1.26
+    "ts": 1798212995.7124698,
+    "rt": 1.289
   },
   "https://media.jibs.co.kr/stream/1/play.m3u8": {
     "alive": true,
-    "ts": 1798091098.0977287,
-    "rt": 1.464
+    "ts": 1798212995.7420442,
+    "rt": 1.658
   },
   "https://bob.x1co.com.br/hls/stream.m3u8": {
     "alive": false,
-    "ts": 1798091109.6953046,
-    "rt": 0.047
+    "ts": 1798213005.9840841,
+    "rt": 0.028
   },
   "http://edge01.cdn.omxx.net/live/ar/dz/xx/one/index.m3u8": {
     "alive": false,
@@ -87041,13 +87041,13 @@
   },
   "https://live.nordtv24.eu/live_ntv24_b08e4fc321864e90/index.m3u8": {
     "alive": false,
-    "ts": 1798091109.7157245,
+    "ts": 1798213006.0610228,
     "rt": 9999
   },
   "https://api-tv33.yayin.com.tr/ordubeltv/video.m3u8": {
     "alive": true,
-    "ts": 1798091110.0861478,
-    "rt": 0.462
+    "ts": 1798213006.3027601,
+    "rt": 0.436
   },
   "https://live.colatvromania.com/primacomedy/manifest": {
     "alive": true,
@@ -87061,73 +87061,73 @@
   },
   "https://cdn.kift.live/live/quantumtvla/index.m3u8": {
     "alive": true,
-    "ts": 1798091111.6826015,
-    "rt": 0.047
+    "ts": 1798213007.4690034,
+    "rt": 0.043
   },
   "https://cdn.kift.live/live/optiradiotv/index.m3u8": {
     "alive": true,
-    "ts": 1798091110.2062242,
-    "rt": 0.243
+    "ts": 1798213006.3381097,
+    "rt": 0.168
   },
   "https://r.il.cdn-redge.media/livehls/oil/freetv/live/hop_pele/live.livx/playlist.m3u8": {
     "alive": true,
-    "ts": 1798091110.8902292,
-    "rt": 1.519
+    "ts": 1798213007.0077,
+    "rt": 1.176
   },
   "http://194.213.121.1:4321/udp/228.0.3.61:1234": {
     "alive": false,
-    "ts": 1798091111.0104365,
+    "ts": 1798213007.1951795,
     "rt": 9999
   },
   "https://radyotelekomtv.com/player/m3u8/f602c115ad39b05b388785cd07bb0027/f602c115ad39b05b388785cd07bb0027.m3u8": {
     "alive": false,
-    "ts": 1798091113.8178163,
-    "rt": 0.164
+    "ts": 1798213008.895526,
+    "rt": 0.125
   },
   "https://stream.smotrim.ru/hls3/fasttv10/playlist_1.m3u8": {
     "alive": true,
-    "ts": 1798091114.6425078,
-    "rt": 0.625
+    "ts": 1798213010.015771,
+    "rt": 0.147
   },
   "https://tv4-live.lg.mncdn.com/tv4_turkmedya/live.m3u8": {
     "alive": true,
-    "ts": 1798091116.3796654,
-    "rt": 0.337
+    "ts": 1798213012.2235267,
+    "rt": 0.217
   },
   "https://tvs.kasumay.international/hls/radioalsaceintl.m3u8": {
     "alive": true,
-    "ts": 1798091116.7096443,
-    "rt": 0.735
+    "ts": 1798213012.4045026,
+    "rt": 0.356
   },
   "https://api.albayane.ci/streams/tv/playlist.m3u8": {
     "alive": true,
-    "ts": 1798091116.6459305,
-    "rt": 1.074
+    "ts": 1798213012.3371668,
+    "rt": 0.998
   },
   "https://edge.enhdtv.com/unciontv/index.m3u8": {
     "alive": true,
-    "ts": 1798091117.025639,
-    "rt": 0.177
+    "ts": 1798213012.7610755,
+    "rt": 0.153
   },
   "http://163.61.226.31:9981/stream/channelid/494430938?profile=pass": {
     "alive": true,
-    "ts": 1798091092.0669322,
-    "rt": 0.549
+    "ts": 1798212990.5244339,
+    "rt": 0.454
   },
   "https://r.il.cdn-redge.media/livehls/oil/freetv/live/yalduti_songs/live.livx/playlist.m3u8": {
     "alive": true,
-    "ts": 1798091117.8825617,
-    "rt": 1.355
+    "ts": 1798213013.4428425,
+    "rt": 1.139
   },
   "https://r.il.cdn-redge.media/livehls/oil/freetv/live/yalduti/live.livx/playlist.m3u8": {
     "alive": true,
-    "ts": 1798091117.8413785,
-    "rt": 1.398
+    "ts": 1798213013.416779,
+    "rt": 1.018
   },
   "https://r.il.cdn-redge.media/livehls/oil/freetv/live/yoyo/live.livx/playlist.m3u8": {
     "alive": true,
-    "ts": 1798091117.98739,
-    "rt": 1.24
+    "ts": 1798213013.467306,
+    "rt": 1.159
   },
   "ch1-179718455.ts?ctyun_app=wjtv&ctyun_stream=ch1&ctyun_rate=0.000": {
     "alive": false,
@@ -87386,8 +87386,8 @@
   },
   "https://streaming004.gestec-video.com/hls/7TVARCOS.m3u8": {
     "alive": true,
-    "ts": 1798091090.7692826,
-    "rt": 0.747
+    "ts": 1798212989.5405803,
+    "rt": 0.401
   },
   "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_2/index.m3u8": {
     "alive": false,
@@ -87401,13 +87401,13 @@
   },
   "https://streaming004.gestec-video.com/hls/7TVCADIZ.m3u8": {
     "alive": true,
-    "ts": 1798091090.7476544,
-    "rt": 0.789
+    "ts": 1798212989.5383475,
+    "rt": 0.412
   },
   "https://streaming004.gestec-video.com/hls/7TVROTA.m3u8": {
     "alive": true,
-    "ts": 1798091090.7637732,
-    "rt": 0.751
+    "ts": 1798212989.53964,
+    "rt": 0.407
   },
   "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_bbc_earth_hd/index.m3u8": {
     "alive": false,
@@ -87416,12 +87416,12 @@
   },
   "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1313540": {
     "alive": false,
-    "ts": 1798091092.724594,
+    "ts": 1798212991.166996,
     "rt": 9999
   },
   "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422": {
     "alive": false,
-    "ts": 1798091092.5832489,
+    "ts": 1798212991.008871,
     "rt": 9999
   },
   "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_boomerang_hd/index.m3u8": {
@@ -87481,12 +87481,12 @@
   },
   "https://cri-streamer3.cdn.3bbtv.com:8443/3bb/live/107/107.mpd": {
     "alive": true,
-    "ts": 1798091093.691108,
-    "rt": 0.739
+    "ts": 1798212992.3215332,
+    "rt": 0.796
   },
   "https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-bmo0niz694whx.m3u8": {
     "alive": false,
-    "ts": 1798091094.8764327,
+    "ts": 1798212993.2618747,
     "rt": 9999
   },
   "https://streaming.sattvgo.com.br/DISCOVERY_THEATER_HD/playlist.m3u8": {
@@ -87516,7 +87516,7 @@
   },
   "https://d2epgk1fomaa1g.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-9n8y4tw0bk3an/live/fast-channel-el-pais/fast-channel-el-pais.m3u8": {
     "alive": false,
-    "ts": 1798091094.972768,
+    "ts": 1798212993.2641168,
     "rt": 9999
   },
   "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_food_network_hd/index.m3u8": {
@@ -87526,8 +87526,8 @@
   },
   "https://edge-nodo-003.streaming.hitcloser.net/eltorotv-streaming-web/index.m3u8": {
     "alive": true,
-    "ts": 1798091095.043156,
-    "rt": 0.621
+    "ts": 1798212993.3194761,
+    "rt": 0.436
   },
   "https://streaming.sattvgo.com.br/HBO2/playlist.m3u8": {
     "alive": false,
@@ -87536,8 +87536,8 @@
   },
   "https://r.il.cdn-redge.media/livehls/oil/freetv/live/erez_nehederet/live.livx/playlist.m3u8": {
     "alive": true,
-    "ts": 1798091095.2017071,
-    "rt": 0.893
+    "ts": 1798212993.6245909,
+    "rt": 0.59
   },
   "https://streaming.sattvgo.com.br/HBO/playlist.m3u8": {
     "alive": false,
@@ -87591,47 +87591,47 @@
   },
   "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1724362": {
     "alive": false,
-    "ts": 1798091099.5132306,
+    "ts": 1798212997.1360576,
     "rt": 9999
   },
   "https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_10/live.livx/playlist.m3u8": {
     "alive": true,
-    "ts": 1798091096.2847106,
-    "rt": 1.54
+    "ts": 1798212994.4049962,
+    "rt": 0.713
   },
   "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1724363": {
     "alive": false,
-    "ts": 1798091099.5313277,
+    "ts": 1798212997.1500943,
     "rt": 9999
   },
   "https://cri-streamer3.cdn.3bbtv.com:8443/3bb/live/103/103.mpd": {
     "alive": true,
-    "ts": 1798091097.6400158,
-    "rt": 0.787
+    "ts": 1798212995.457346,
+    "rt": 0.835
   },
   "https://stream.hyperadio.nl/tv/master.m3u8": {
     "alive": true,
-    "ts": 1798091098.4747965,
-    "rt": 0.586
+    "ts": 1798212996.0283425,
+    "rt": 0.442
   },
   "https://stream.ads.ottera.tv/playlist.m3u8?network_id=15619&avod=1&coppa=0&td=6&is_lat=%5BLMT%5D&dnt=%5BDNS%5D&us_privacy=%5BUS_PRIVACY%5D&did=%5BDEVICE_ID%5D&ip=%5BIP%5D&ua=%5BUA%5D&ifa_type=%5BIFA_TYPE%5D&app_bundle=%5BAPP_BUNDLE%5D": {
     "alive": true,
-    "ts": 1798091100.581503,
-    "rt": 0.257
+    "ts": 1798212998.03482,
+    "rt": 0.394
   },
   "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=936778": {
     "alive": false,
-    "ts": 1798091102.7469738,
+    "ts": 1798212999.5006366,
     "rt": 9999
   },
   "http://213.163.13.122:1559/udp/239.1.10.54:2000": {
     "alive": false,
-    "ts": 1798091097.8254423,
+    "ts": 1798212995.4830644,
     "rt": 9999
   },
   "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=177622": {
     "alive": false,
-    "ts": 1798091107.6670141,
+    "ts": 1798213003.1077168,
     "rt": 9999
   },
   "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_nat_geographic_hd/index.m3u8": {
@@ -87646,22 +87646,22 @@
   },
   "https://stream1.antenaplay.ro/promo/nhl-27-2812/chunklist.m3u8": {
     "alive": true,
-    "ts": 1798091109.4192138,
-    "rt": 0.667
+    "ts": 1798213005.632093,
+    "rt": 0.429
   },
   "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=902110": {
     "alive": false,
-    "ts": 1798091110.9288726,
+    "ts": 1798213007.1603866,
     "rt": 9999
   },
   "https://vps-9f1e2662.vps.ovh.net/hls/antenitatv.m3u8": {
     "alive": true,
-    "ts": 1798091110.9173412,
-    "rt": 0.797
+    "ts": 1798213007.0958152,
+    "rt": 0.499
   },
   "https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/master.m3u8": {
     "alive": false,
-    "ts": 1798091113.2541232,
+    "ts": 1798213008.3130953,
     "rt": 9999
   },
   "https://streaming.sattvgo.com.br/REDE_TV_HD/playlist.m3u8": {
@@ -87671,8 +87671,8 @@
   },
   "https://streaming.onnethn.com/SONY_HD/index.m3u8": {
     "alive": true,
-    "ts": 1798091114.719752,
-    "rt": 0.345
+    "ts": 1798213010.0951686,
+    "rt": 0.149
   },
   "https://streaming.sattvgo.com.br/SPACE_HD/playlist.m3u8": {
     "alive": false,
@@ -87686,8 +87686,8 @@
   },
   "https://ta-sg1.vidinfra.com/ta-sg1/97bf70b4-9756-4e85-9012-11a984082df0/master.m3u8": {
     "alive": true,
-    "ts": 1798091114.6619067,
-    "rt": 0.719
+    "ts": 1798213010.0238993,
+    "rt": 0.778
   },
   "https://streaming.sattvgo.com.br/TCM_HD/playlist.m3u8": {
     "alive": false,
@@ -87696,8 +87696,8 @@
   },
   "https://r.il.cdn-redge.media/livehls/oil/freetv/live/savri/live.livx/playlist.m3u8": {
     "alive": true,
-    "ts": 1798091113.9098966,
-    "rt": 1.536
+    "ts": 1798213009.136515,
+    "rt": 1.184
   },
   "http://edge01.cdn.omxx.net/live/ar/ae/osn/tlc/index.m3u8": {
     "alive": false,
@@ -87726,13 +87726,13 @@
   },
   "https://play.cdn.enetres.net/091DB7AFBD77442B9BA2F141DCC182F5021/021/playlist.m3u8": {
     "alive": true,
-    "ts": 1798091116.3489633,
-    "rt": 0.888
+    "ts": 1798213012.144581,
+    "rt": 0.677
   },
   "https://vtm2.msinteractiva.com/vallenuevotv2/vallenuevotv2/playlist.m3u8": {
     "alive": true,
-    "ts": 1798091117.362883,
-    "rt": 1.207
+    "ts": 1798213012.9367182,
+    "rt": 1.284
   },
   "https://cdnbarinas.tvzamora.com/vtv/index.m3u8": {
     "alive": false,
@@ -87741,8 +87741,8 @@
   },
   "https://ta-sg1.vidinfra.com/ta-sg1/68569c4d-0568-4933-83b2-f3b3bc32fe45/master.m3u8": {
     "alive": true,
-    "ts": 1798091117.1462164,
-    "rt": 0.695
+    "ts": 1798213012.8437212,
+    "rt": 0.761
   },
   "https://streaming.sattvgo.com.br/WARNER_HD/playlist.m3u8": {
     "alive": false,
@@ -87751,8 +87751,8 @@
   },
   "https://r.il.cdn-redge.media/livehls/oil/freetv/live/vamos/live.livx/playlist.m3u8": {
     "alive": true,
-    "ts": 1798091117.445163,
-    "rt": 1.657
+    "ts": 1798213012.9493392,
+    "rt": 1.147
   },
   "ch1-179739176.ts?ctyun_app=wjtv&ctyun_stream=ch1&ctyun_rate=0.000": {
     "alive": false,
@@ -88306,23 +88306,23 @@
   },
   "http://138.59.177.78:9999/play/a0fv/index.m3u8": {
     "alive": true,
-    "ts": 1798091091.8024027,
-    "rt": 0.139
+    "ts": 1798212990.2487755,
+    "rt": 0.073
   },
   "https://d1jagpxpm5efql.cloudfront.net/1_3/index.m3u8": {
     "alive": true,
-    "ts": 1798091091.5881743,
-    "rt": 0.154
+    "ts": 1798212990.1579595,
+    "rt": 0.12
   },
   "https://ddycmnicl95kp.cloudfront.net/live/1odfmwd056bc/master.m3u8": {
     "alive": true,
-    "ts": 1798091091.5990098,
-    "rt": 0.208
+    "ts": 1798212990.1771712,
+    "rt": 0.149
   },
   "https://ddycmnicl95kp.cloudfront.net/live/g0j7tkd8z6ih/master.m3u8": {
     "alive": true,
-    "ts": 1798091091.6435354,
-    "rt": 0.159
+    "ts": 1798212990.2121942,
+    "rt": 0.097
   },
   "http://edge01.cdn.omxx.net/live/ar/eg/xx/alqahera_news/index.m3u8": {
     "alive": false,
@@ -88381,7 +88381,7 @@
   },
   "https://pb-ab2qxzv3xf291.akamaized.net/Cold_Case_Files.m3u8": {
     "alive": false,
-    "ts": 1798091093.926238,
+    "ts": 1798212992.3860195,
     "rt": 9999
   },
   "http://edge01.cdn.omxx.net/live/ar/kw/xx/alshahed/index.m3u8": {
@@ -88406,7 +88406,7 @@
   },
   "https://pb-6csswagmy4nat.akamaized.net/Ebony_TV_by_Lionsgate.m3u8": {
     "alive": false,
-    "ts": 1798091094.744166,
+    "ts": 1798212993.1624427,
     "rt": 9999
   },
   "http://edge01.cdn.omxx.net/live/ar/eg/cbc/cbc/index.m3u8": {
@@ -88426,7 +88426,7 @@
   },
   "https://live02-seg.msf.cdn.mediaset.net/live/ch-lb/lb-clr.isml/index.m3u8": {
     "alive": false,
-    "ts": 1798091090.7702994,
+    "ts": 1798212989.5427177,
     "rt": 9999
   },
   "http://edge01.cdn.omxx.net/live/ar/ae/osn/osn_discovery_family/index.m3u8": {
@@ -88436,8 +88436,8 @@
   },
   "http://200.115.96.61:9090/play/a0l2/index.m3u8": {
     "alive": true,
-    "ts": 1798091093.1783507,
-    "rt": 0.159
+    "ts": 1798212991.593573,
+    "rt": 0.089
   },
   "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_7_hd/index.m3u8": {
     "alive": false,
@@ -88451,13 +88451,13 @@
   },
   "https://cdn4.wind.do/streams/antena21/antena21_master.m3u8": {
     "alive": true,
-    "ts": 1798091091.6272273,
-    "rt": 0.737
+    "ts": 1798212990.184437,
+    "rt": 0.558
   },
   "https://streamtv.wnetwork.app/chinolatv.m3u8": {
     "alive": true,
-    "ts": 1798091093.5531037,
-    "rt": 0.209
+    "ts": 1798212992.2389386,
+    "rt": 0.147
   },
   "http://edge01.cdn.omxx.net/live/ar/eg/xx/extra_live/index.m3u8": {
     "alive": false,
@@ -88471,68 +88471,68 @@
   },
   "https://linear-796.frequency.stream/mt/vizio/796/hls/master/playlist.m3u8": {
     "alive": true,
-    "ts": 1798091092.922175,
-    "rt": 0.17
+    "ts": 1798212991.351419,
+    "rt": 0.075
   },
   "http://221.120.140.115:8000/play/a01f": {
     "alive": true,
-    "ts": 1798091092.9279242,
-    "rt": 0.357
+    "ts": 1798212991.3651738,
+    "rt": 0.399
   },
   "http://38.250.174.39:8199/play/a01a/index.m3u8": {
     "alive": true,
-    "ts": 1798091095.4106731,
-    "rt": 0.32
+    "ts": 1798212993.6828237,
+    "rt": 0.245
   },
   "https://live.obitv.com.do/canal57.m3u8": {
     "alive": true,
-    "ts": 1798091094.7956202,
-    "rt": 0.543
+    "ts": 1798212993.1819937,
+    "rt": 0.408
   },
   "https://canalesdominicanos.live/s.php?c=036&f=stream.m3u8": {
     "alive": true,
-    "ts": 1798091093.513966,
-    "rt": 2.53
+    "ts": 1798212991.9414134,
+    "rt": 0.406
   },
   "https://cdn-6.nxplay.com.br/FOOD_NETWORK/index.m3u8": {
     "alive": true,
-    "ts": 1798091095.8882158,
-    "rt": 0.649
+    "ts": 1798212994.071856,
+    "rt": 0.49
   },
   "https://jmp2.uk/plu-6540fee72cf13100085d5a18.m3u8": {
     "alive": true,
-    "ts": 1798091094.529552,
-    "rt": 0.295
+    "ts": 1798212992.826631,
+    "rt": 0.803
   },
   "https://r.il.cdn-redge.media/livehls/oil/freetv/live/starz/live.livx/playlist.m3u8": {
     "alive": true,
-    "ts": 1798091091.7012432,
-    "rt": 0.882
+    "ts": 1798212990.2236888,
+    "rt": 0.82
   },
   "https://r.il.cdn-redge.media/livehls/oil/freetv/live/teva_channel/live.livx/playlist.m3u8": {
     "alive": true,
-    "ts": 1798091091.73564,
-    "rt": 1.45
+    "ts": 1798212990.2279863,
+    "rt": 1.149
   },
   "https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_israeli_movies/live.livx/playlist.m3u8": {
     "alive": true,
-    "ts": 1798091097.0601091,
-    "rt": 0.862
+    "ts": 1798212994.9855819,
+    "rt": 0.731
   },
   "https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_horror/live.livx/playlist.m3u8": {
     "alive": true,
-    "ts": 1798091096.7269754,
-    "rt": 0.861
+    "ts": 1798212994.955748,
+    "rt": 0.29
   },
   "https://stream1.28tv.online/HilandoFinoTvcanal77/index.m3u8": {
     "alive": true,
-    "ts": 1798091097.8290844,
-    "rt": 0.269
+    "ts": 1798212995.515265,
+    "rt": 0.197
   },
   "https://r.il.cdn-redge.media/livehls/oil/freetv/live/music_channel/live.livx/playlist.m3u8": {
     "alive": true,
-    "ts": 1798091097.263205,
-    "rt": 0.339
+    "ts": 1798212995.1315324,
+    "rt": 0.289
   },
   "http://edge01.cdn.omxx.net/live/ar/eg/xx/hya/index.m3u8": {
     "alive": false,
@@ -88556,38 +88556,38 @@
   },
   "https://streamtv.wnetwork.app/luzdivinatv.m3u8": {
     "alive": true,
-    "ts": 1798091102.7013857,
-    "rt": 0.232
+    "ts": 1798212999.345357,
+    "rt": 0.155
   },
   "https://r.il.cdn-redge.media/livehls/oil/freetv/live/imagin_comedy/live.livx/playlist.m3u8": {
     "alive": true,
-    "ts": 1798091096.1482553,
-    "rt": 1.115
+    "ts": 1798212994.2369723,
+    "rt": 0.719
   },
   "https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_romance/live.livx/playlist.m3u8": {
     "alive": true,
-    "ts": 1798091097.1585815,
-    "rt": 0.35
+    "ts": 1798212995.0110323,
+    "rt": 0.731
   },
   "https://r.il.cdn-redge.media/livehls/oil/freetv/live/imagin_drama/live.livx/playlist.m3u8": {
     "alive": true,
-    "ts": 1798091096.2345858,
-    "rt": 1.375
+    "ts": 1798212994.303119,
+    "rt": 1.17
   },
   "https://r.il.cdn-redge.media/livehls/oil/freetv/live/comedy_2_channel/live.livx/playlist.m3u8": {
     "alive": true,
-    "ts": 1798091096.1159587,
-    "rt": 0.944
+    "ts": 1798212994.235602,
+    "rt": 0.75
   },
   "https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_thriller/live.livx/playlist.m3u8": {
     "alive": true,
-    "ts": 1798091097.1772113,
-    "rt": 0.35
+    "ts": 1798212995.1183143,
+    "rt": 0.309
   },
   "https://r.il.cdn-redge.media/livehls/oil/freetv/live/imagin_lifestyle/live.livx/playlist.m3u8": {
     "alive": true,
-    "ts": 1798091096.276695,
-    "rt": 1.363
+    "ts": 1798212994.370497,
+    "rt": 1.091
   },
   "http://edge01.cdn.omxx.net/live/ar/ae/osn/showcase_classics/index.m3u8": {
     "alive": false,
@@ -88601,48 +88601,48 @@
   },
   "https://r.il.cdn-redge.media/livehls/oil/freetv/live/imagin_cooking/live.livx/playlist.m3u8": {
     "alive": true,
-    "ts": 1798091096.2362974,
-    "rt": 1.589
+    "ts": 1798212994.3354273,
+    "rt": 1.122
   },
   "https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_family/live.livx/playlist.m3u8": {
     "alive": true,
-    "ts": 1798091096.5414343,
-    "rt": 0.867
+    "ts": 1798212994.6176796,
+    "rt": 0.578
   },
   "https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_action/live.livx/playlist.m3u8": {
     "alive": true,
-    "ts": 1798091096.2983332,
-    "rt": 0.879
+    "ts": 1798212994.4508216,
+    "rt": 0.681
   },
   "https://r.il.cdn-redge.media/livehls/oil/freetv/live/imagin_doco/live.livx/playlist.m3u8": {
     "alive": true,
-    "ts": 1798091096.2020442,
-    "rt": 1.627
+    "ts": 1798212994.2925453,
+    "rt": 1.171
   },
   "https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_comedy/live.livx/playlist.m3u8": {
     "alive": true,
-    "ts": 1798091096.3665361,
-    "rt": 0.792
+    "ts": 1798212994.5431898,
+    "rt": 0.916
   },
   "https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_drama/live.livx/playlist.m3u8": {
     "alive": true,
-    "ts": 1798091096.5373435,
-    "rt": 0.727
+    "ts": 1798212994.5618143,
+    "rt": 0.608
   },
   "http://88.212.7.14/live/music_plus/index.m3u8": {
     "alive": true,
-    "ts": 1798091107.9673774,
-    "rt": 0.278
+    "ts": 1798213003.6764982,
+    "rt": 0.225
   },
   "https://streamtv.wnetwork.app/latoratv.m3u8": {
     "alive": true,
-    "ts": 1798091116.2911577,
-    "rt": 0.252
+    "ts": 1798213012.0598128,
+    "rt": 0.085
   },
   "https://live.obitv.com.do/canal27.m3u8": {
     "alive": true,
-    "ts": 1798091113.4577258,
-    "rt": 0.345
+    "ts": 1798213008.4103377,
+    "rt": 0.263
   },
   "http://edge01.cdn.omxx.net/live/fr/fr/unit/tcm_cinema/index.m3u8": {
     "alive": false,
@@ -88651,18 +88651,18 @@
   },
   "https://live02-seg.msf.cdn.mediaset.net/live/ch-lt/lt-clr.isml/index.m3u8": {
     "alive": false,
-    "ts": 1798091116.1442313,
+    "ts": 1798213012.0386012,
     "rt": 9999
   },
   "https://jmp2.uk/plu-66df8a29b25d2b0008fc5fe0.m3u8": {
     "alive": true,
-    "ts": 1798091101.8460321,
-    "rt": 0.779
+    "ts": 1798212998.8467858,
+    "rt": 0.703
   },
   "https://cdn.40mediagroup.com/live/c7eds/TLMasSV_SantaAna/SA_LIVE_hls_enc/master.m3u8": {
     "alive": true,
-    "ts": 1798091115.996691,
-    "rt": 0.147
+    "ts": 1798213011.7356663,
+    "rt": 0.104
   },
   "http://edge01.cdn.omxx.net/live/ru/ru/unit/tv1000_action_hd/index.m3u8": {
     "alive": false,
@@ -88671,48 +88671,48 @@
   },
   "https://live2.telemicro.com.do/abr/live/ref-a-live-telemicrocast-1080p/playlist_dvr.m3u8": {
     "alive": false,
-    "ts": 1798091115.7231128,
+    "ts": 1798213011.4920983,
     "rt": 9999
   },
   "https://aka-live1050.delivery.roku.com/e315a33c-9101-4e32-b6ee-34fdc2988e17/t2-origin/out/v1/live.m3u8": {
     "alive": true,
-    "ts": 1798091115.0588222,
-    "rt": 0.306
+    "ts": 1798213010.4179149,
+    "rt": 0.431
   },
   "http://138.121.15.230:9002/UNIVERSAL-CHANNEL/index.m3u8": {
     "alive": true,
-    "ts": 1798091117.1193967,
-    "rt": 0.11
+    "ts": 1798213012.8221111,
+    "rt": 0.072
   },
   "https://51-170-59-73.sslip.io/tv/mixiatv.m3u8": {
     "alive": true,
-    "ts": 1798091106.9615705,
-    "rt": 0.442
+    "ts": 1798213002.6561584,
+    "rt": 0.443
   },
   "https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_global/live.livx/playlist.m3u8": {
     "alive": true,
-    "ts": 1798091097.2645319,
-    "rt": 0.996
+    "ts": 1798212995.1700573,
+    "rt": 0.587
   },
   "http://flash2.xdevel.com/rtptv/rtptv/playlist.m3u8": {
     "alive": true,
-    "ts": 1798091113.6169984,
-    "rt": 0.528
+    "ts": 1798213008.55611,
+    "rt": 0.314
   },
   "https://distribution.sportitalialive.it/sportitalia/sihd_abr2/playlist.m3u8": {
-    "alive": false,
-    "ts": 1798091114.736894,
-    "rt": 9999
+    "alive": true,
+    "ts": 1798213010.143215,
+    "rt": 1.923
   },
   "http://138.121.15.230:9002/STUDIO-UNIVERSAL/index.m3u8": {
     "alive": true,
-    "ts": 1798091115.0652397,
-    "rt": 0.213
+    "ts": 1798213010.4340644,
+    "rt": 0.141
   },
   "https://betistv-live.flumotion.com/amIKPhPFcG88HBZ85cpsVg/1797551083/betistv/live_all/playlist.m3u8": {
     "alive": false,
-    "ts": 1798091092.8366432,
-    "rt": 0.024
+    "ts": 1798212991.290544,
+    "rt": 0.017
   },
   "http://45.171.108.253:8888/DISNEY_CHANNEL/index.m3u8": {
     "alive": false,
@@ -88726,7 +88726,7 @@
   },
   "http://192.168.1.36:8080/canal.m3u8": {
     "alive": false,
-    "ts": 1798091100.6920958,
+    "ts": 1798212998.1119163,
     "rt": 9999
   },
   "ch1-179758232.ts?ctyun_app=wjtv&ctyun_stream=ch1&ctyun_rate=0.000": {
@@ -88781,8 +88781,8 @@
   },
   "http://186.219.52.187/agro_canal/index.m3u8": {
     "alive": true,
-    "ts": 1798091090.7936246,
-    "rt": 0.323
+    "ts": 1798212989.6183305,
+    "rt": 0.252
   },
   "http://edge01.cdn.omxx.net/live/ar/ye/xx/alhawyah/index.m3u8": {
     "alive": false,
@@ -88806,13 +88806,13 @@
   },
   "http://190.93.224.42/ATV-PLUS/index.m3u8": {
     "alive": true,
-    "ts": 1798091091.8224697,
-    "rt": 0.333
+    "ts": 1798212990.3092794,
+    "rt": 0.262
   },
   "https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_news/live.livx/playlist.m3u8": {
     "alive": true,
-    "ts": 1798091092.274344,
-    "rt": 0.581
+    "ts": 1798212990.7376235,
+    "rt": 0.458
   },
   "http://edge01.cdn.omxx.net/live/ru/ru/unit/hollywood_hd/index.m3u8": {
     "alive": false,
@@ -88821,8 +88821,8 @@
   },
   "http://186.219.52.187/canal_rural/index.m3u8": {
     "alive": true,
-    "ts": 1798091093.3127003,
-    "rt": 0.162
+    "ts": 1798212991.693827,
+    "rt": 0.127
   },
   "http://edge01.cdn.omxx.net/live/it/it/unit/canale-5/index.m3u8": {
     "alive": false,
@@ -88831,8 +88831,8 @@
   },
   "http://190.109.2.92:8000/play/a00z/index.m3u8": {
     "alive": true,
-    "ts": 1798091093.2853978,
-    "rt": 0.185
+    "ts": 1798212991.682318,
+    "rt": 0.137
   },
   "http://edge01.cdn.omxx.net/live/ar/xx/xx/cnn/index.m3u8": {
     "alive": false,
@@ -88841,23 +88841,23 @@
   },
   "https://live-mcl.cdn01.net/smarttv/64wj6m6d8/playlist.m3u8": {
     "alive": true,
-    "ts": 1798091094.0527186,
-    "rt": 0.666
+    "ts": 1798212992.5226753,
+    "rt": 0.326
   },
   "http://45.185.163.75:8000/play/a02j/index.m3u8": {
     "alive": true,
-    "ts": 1798091094.4852395,
-    "rt": 0.259
+    "ts": 1798212992.7601593,
+    "rt": 0.489
   },
   "http://58.147.140.106:8000/play/a0bi/index.m3u8": {
     "alive": true,
-    "ts": 1798091094.5087504,
-    "rt": 0.566
+    "ts": 1798212992.8154683,
+    "rt": 1.635
   },
   "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/116.m3u8": {
     "alive": true,
-    "ts": 1798091095.4125419,
-    "rt": 0.171
+    "ts": 1798212993.7004597,
+    "rt": 0.14
   },
   "http://edge01.cdn.omxx.net/live/it/it/unit/italia-1/index.m3u8": {
     "alive": false,
@@ -88876,8 +88876,8 @@
   },
   "http://186.219.52.187/jp_news/index.m3u8": {
     "alive": true,
-    "ts": 1798091099.5880513,
-    "rt": 0.322
+    "ts": 1798212997.2177384,
+    "rt": 0.252
   },
   "http://edge01.cdn.omxx.net/live/se/se/unit/kanal_5/index.m3u8": {
     "alive": false,
@@ -88901,13 +88901,13 @@
   },
   "https://redirector.rudo.video/hls-video/plus226/latina2/latina2.smil/playlist.m3u8": {
     "alive": true,
-    "ts": 1798091100.838551,
-    "rt": 1.007
+    "ts": 1798212998.428579,
+    "rt": 0.418
   },
   "https://183.giatvcdn.com/ssh101/ssh101/montonestvrd/chunks.m3u8": {
     "alive": true,
-    "ts": 1798091107.4037223,
-    "rt": 0.239
+    "ts": 1798213002.857692,
+    "rt": 0.083
   },
   "http://edge01.cdn.omxx.net/live/pl/pl/unit/nuta_tv/index.m3u8": {
     "alive": false,
@@ -88916,12 +88916,12 @@
   },
   "http://23.237.104.106:8080/USA_NAT_GEO_WILD/index.m3u8": {
     "alive": true,
-    "ts": 1798091109.249839,
-    "rt": 0.099
+    "ts": 1798213005.3504987,
+    "rt": 0.086
   },
   "https://cdn3.wowza.com/5/L1Uzd2FrbVlLRG1W/live/smil:nmtvuk.smil/playlist.m3u8": {
     "alive": false,
-    "ts": 1798091109.418615,
+    "ts": 1798213005.63144,
     "rt": 9999
   },
   "http://edge01.cdn.omxx.net/live/es/es/unit/nickelodeon/index.m3u8": {
@@ -88935,23 +88935,23 @@
     "rt": 9999
   },
   "http://181.224.200.5:2277/play/kkio/index.m3u8": {
-    "alive": false,
-    "ts": 1798091110.673014,
-    "rt": 9999
+    "alive": true,
+    "ts": 1798213006.9035175,
+    "rt": 0.256
   },
   "http://186.33.57.100:8000/play/a1vm/index.m3u8": {
     "alive": true,
-    "ts": 1798091110.7086692,
-    "rt": 0.22
+    "ts": 1798213006.9438841,
+    "rt": 0.152
   },
   "https://kcetdt.lls.pbs.org/kcetdt-hls_720p.m3u8": {
     "alive": true,
-    "ts": 1798091110.8040502,
-    "rt": 0.271
+    "ts": 1798213006.989076,
+    "rt": 0.403
   },
   "https://144.21.55.147/live/pbc/index.m3u8": {
     "alive": false,
-    "ts": 1798091110.7190132,
+    "ts": 1798213006.9761481,
     "rt": 9999
   },
   "http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-3/index.m3u8": {
@@ -88991,12 +88991,12 @@
   },
   "https://stream.mdc.akamaized.net/live/20260615/ngrp:revelationtvhd.stream_web/playlist.m3u8": {
     "alive": false,
-    "ts": 1798091113.3452723,
+    "ts": 1798213008.3992233,
     "rt": 9999
   },
   "http://170.84.165.204/CNT_HD/index.m3u8": {
     "alive": false,
-    "ts": 1798091113.2543774,
+    "ts": 1798213008.3133316,
     "rt": 9999
   },
   "http://edge01.cdn.omxx.net/live/fr/fr/unit/rfm_tv/index.m3u8": {
@@ -89006,8 +89006,8 @@
   },
   "https://live.obitv.com.do/canal67.m3u8": {
     "alive": true,
-    "ts": 1798091113.498532,
-    "rt": 0.296
+    "ts": 1798213008.4625134,
+    "rt": 0.209
   },
   "http://edge01.cdn.omxx.net/live/it/it/unit/sky-arte/index.m3u8": {
     "alive": false,
@@ -89101,8 +89101,8 @@
   },
   "http://181.78.211.244:8005/play/a08d/index.m3u8": {
     "alive": true,
-    "ts": 1798091115.7109404,
-    "rt": 0.239
+    "ts": 1798213011.4907238,
+    "rt": 0.214
   },
   "http://edge01.cdn.omxx.net/live/ua/ua/unit/tet/index.m3u8": {
     "alive": false,
@@ -89111,23 +89111,23 @@
   },
   "https://canalesdominicanos.live/s.php?c=029&f=stream.m3u8": {
     "alive": false,
-    "ts": 1798091115.7390385,
-    "rt": 9999
+    "ts": 1798213011.4992938,
+    "rt": 0.135
   },
   "https://canalesdominicanos.live/s.php?c=023&f=stream.m3u8": {
     "alive": false,
-    "ts": 1798091115.6066878,
-    "rt": 0.154
+    "ts": 1798213011.476868,
+    "rt": 0.137
   },
   "https://d1uw9hvdgmm030.cloudfront.net/v1/master/8a60d8d801256399c3819ed2744d4bbee0de11a6/TTV_Website_Desktop/0c33ef5f1fd4407db5f78d488a6718cf/index.m3u8": {
     "alive": false,
-    "ts": 1798091116.0575652,
+    "ts": 1798213011.963588,
     "rt": 9999
   },
   "http://186.33.57.100:8000/play/a1t8/index.m3u8": {
     "alive": true,
-    "ts": 1798091116.7203693,
-    "rt": 0.225
+    "ts": 1798213012.4411511,
+    "rt": 0.149
   },
   "http://edge01.cdn.omxx.net/live/se/se/unit/v_sport_golf/index.m3u8": {
     "alive": false,
@@ -89146,8 +89146,8 @@
   },
   "https://world.lls.pbs.org/index_720p.m3u8": {
     "alive": true,
-    "ts": 1798091117.720448,
-    "rt": 0.162
+    "ts": 1798213013.4086282,
+    "rt": 0.161
   },
   "ch1-179765706.ts?ctyun_app=wjtv&ctyun_stream=ch1&ctyun_rate=0.000": {
     "alive": false,
@@ -89751,8 +89751,8 @@
   },
   "http://200.50.155.180:8010/play/a0h22/index.m3u8": {
     "alive": true,
-    "ts": 1798091092.9490469,
-    "rt": 0.333
+    "ts": 1798212991.3769631,
+    "rt": 0.259
   },
   "http://edge01.cdn.omxx.net/live/en/us/unit/disney_channel/index.m3u8": {
     "alive": false,
@@ -89766,13 +89766,13 @@
   },
   "http://23.237.104.27:8080/USA_FX/index.m3u8": {
     "alive": true,
-    "ts": 1798091097.4085724,
-    "rt": 0.049
+    "ts": 1798212995.1956563,
+    "rt": 0.045
   },
   "https://gc6b9g2jvpee.gzstv.com/live/20261203zbtest_4K.m3u8": {
     "alive": true,
-    "ts": 1798091097.509364,
-    "rt": 1.565
+    "ts": 1798212995.361686,
+    "rt": 1.568
   },
   "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mtv_lebanon/live.livx/playlist.m3u8": {
     "alive": true,
@@ -89791,13 +89791,13 @@
   },
   "https://novacasthd.com/hls/straradioshowtv/index.m3u8": {
     "alive": false,
-    "ts": 1798091114.9411983,
+    "ts": 1798213010.3200984,
     "rt": 9999
   },
   "http://23.237.104.27:8080/USA_STARZ/index.m3u8": {
     "alive": true,
-    "ts": 1798091115.020773,
-    "rt": 0.096
+    "ts": 1798213010.3476646,
+    "rt": 0.086
   },
   "http://edge01.cdn.omxx.net/live/en/us/unit/tcm/index.m3u8": {
     "alive": false,
@@ -90361,18 +90361,18 @@
   },
   "https://streaming.onnethn.com/E_ENTERTAINMENT/playlist.m3u8": {
     "alive": true,
-    "ts": 1798091094.7190425,
-    "rt": 0.349
+    "ts": 1798212993.117562,
+    "rt": 0.146
   },
   "http://edge02.cdn.omxx.net/live/en/us/unit/fox_sports_racing/index.m3u8": {
     "alive": true,
-    "ts": 1798091095.661724,
-    "rt": 0.125
+    "ts": 1798212993.8404648,
+    "rt": 0.1
   },
   "http://190.121.140.222:8081/HTV/index.m3u8": {
     "alive": true,
-    "ts": 1798091098.2615278,
-    "rt": 0.213
+    "ts": 1798212995.7573023,
+    "rt": 0.121
   },
   "ch1-179786523.ts?ctyun_app=wjtv&ctyun_stream=ch1&ctyun_rate=0.000": {
     "alive": false,
@@ -90866,118 +90866,118 @@
   },
   "http://edge02.cdn.omxx.net/live/ar/ye/xx/aden/index.m3u8": {
     "alive": true,
-    "ts": 1798091090.787291,
-    "rt": 0.284
+    "ts": 1798212989.6057074,
+    "rt": 0.226
   },
   "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_8/index.m3u8": {
     "alive": true,
-    "ts": 1798091091.2569823,
-    "rt": 0.123
+    "ts": 1798212989.9342263,
+    "rt": 0.102
   },
   "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_3/index.m3u8": {
     "alive": true,
-    "ts": 1798091091.4224026,
-    "rt": 0.125
+    "ts": 1798212990.0180762,
+    "rt": 0.099
   },
   "http://edge02.cdn.omxx.net/live/ar/kw/xx/albawadi/index.m3u8": {
     "alive": true,
-    "ts": 1798091091.116231,
-    "rt": 0.292
+    "ts": 1798212989.831967,
+    "rt": 0.102
   },
   "http://edge02.cdn.omxx.net/live/ar/ae/osn/safwah/index.m3u8": {
     "alive": true,
-    "ts": 1798091091.082772,
-    "rt": 0.262
+    "ts": 1798212989.8052905,
+    "rt": 0.213
   },
   "http://edge02.cdn.omxx.net/live/ar/ye/xx/aden_almustakilla/index.m3u8": {
     "alive": true,
-    "ts": 1798091091.0713818,
-    "rt": 0.127
+    "ts": 1798212989.8001423,
+    "rt": 0.223
   },
   "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_9/index.m3u8": {
     "alive": true,
-    "ts": 1798091091.345232,
-    "rt": 0.121
+    "ts": 1798212989.9500628,
+    "rt": 0.234
   },
   "http://edge02.cdn.omxx.net/live/ar/ye/xx/alhawyah/index.m3u8": {
     "alive": true,
-    "ts": 1798091091.1715765,
-    "rt": 0.251
+    "ts": 1798212989.8342767,
+    "rt": 0.214
   },
   "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_2/index.m3u8": {
     "alive": true,
-    "ts": 1798091091.4078012,
-    "rt": 0.118
+    "ts": 1798212990.0167983,
+    "rt": 0.206
   },
   "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_1/index.m3u8": {
     "alive": true,
-    "ts": 1798091091.4663568,
-    "rt": 0.122
+    "ts": 1798212990.0235567,
+    "rt": 0.102
   },
   "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_10/index.m3u8": {
     "alive": true,
-    "ts": 1798091091.4831,
-    "rt": 0.252
+    "ts": 1798212990.0418801,
+    "rt": 0.1
   },
   "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_3/index.m3u8": {
     "alive": true,
-    "ts": 1798091091.5035098,
-    "rt": 0.124
+    "ts": 1798212990.0488193,
+    "rt": 0.105
   },
   "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_7/index.m3u8": {
     "alive": true,
-    "ts": 1798091091.3801985,
-    "rt": 0.123
+    "ts": 1798212990.0018303,
+    "rt": 0.21
   },
   "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_4/index.m3u8": {
     "alive": true,
-    "ts": 1798091091.2787542,
-    "rt": 0.302
+    "ts": 1798212989.9468656,
+    "rt": 0.211
   },
   "https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_alba/hevc_iptv_mse_v0.mpd": {
     "alive": false,
-    "ts": 1798091092.206167,
+    "ts": 1798212990.7007449,
     "rt": 9999
   },
   "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_6/index.m3u8": {
     "alive": true,
-    "ts": 1798091091.4752798,
-    "rt": 0.124
+    "ts": 1798212990.0362082,
+    "rt": 0.102
   },
   "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_1/index.m3u8": {
     "alive": true,
-    "ts": 1798091091.3506508,
-    "rt": 0.125
+    "ts": 1798212989.9824135,
+    "rt": 0.195
   },
   "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_5/index.m3u8": {
     "alive": true,
-    "ts": 1798091091.266189,
-    "rt": 0.313
+    "ts": 1798212989.9417894,
+    "rt": 0.204
   },
   "http://edge02.cdn.omxx.net/live/ar/ae/osn/alyawm/index.m3u8": {
     "alive": true,
-    "ts": 1798091091.1014538,
-    "rt": 0.249
+    "ts": 1798212989.8284025,
+    "rt": 0.213
   },
   "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_2/index.m3u8": {
     "alive": true,
-    "ts": 1798091091.5146801,
-    "rt": 0.304
+    "ts": 1798212990.0505922,
+    "rt": 0.2
   },
   "http://edge02.cdn.omxx.net/live/ar/kw/xx/alrai/index.m3u8": {
     "alive": true,
-    "ts": 1798091091.516105,
-    "rt": 0.311
+    "ts": 1798212990.1174395,
+    "rt": 0.099
   },
   "http://edge02.cdn.omxx.net/live/ar/kw/xx/alshahed/index.m3u8": {
     "alive": true,
-    "ts": 1798091091.517398,
-    "rt": 0.311
+    "ts": 1798212990.1256008,
+    "rt": 0.102
   },
   "http://edge02.cdn.omxx.net/live/pl/pl/unit/amc_hd/index.m3u8": {
     "alive": true,
-    "ts": 1798091091.5256453,
-    "rt": 0.118
+    "ts": 1798212990.138268,
+    "rt": 0.105
   },
   "http://edge02.cdn.omxx.net/live/es/es/unit/amc_hd/index.m3u8": {
     "alive": true,
@@ -90986,867 +90986,867 @@
   },
   "http://edge02.cdn.omxx.net/live/ar/ae/osn/animal_planet_hd/index.m3u8": {
     "alive": true,
-    "ts": 1798091091.579786,
-    "rt": 0.121
+    "ts": 1798212990.146085,
+    "rt": 0.103
   },
   "http://edge02.cdn.omxx.net/live/ar/tn/xx/attessia/index.m3u8": {
     "alive": true,
-    "ts": 1798091091.8066816,
-    "rt": 0.125
+    "ts": 1798212990.2510142,
+    "rt": 0.099
   },
   "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_baby/index.m3u8": {
     "alive": true,
-    "ts": 1798091092.1558833,
-    "rt": 0.121
+    "ts": 1798212990.5711598,
+    "rt": 0.1
   },
   "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_bbc_earth_hd/index.m3u8": {
     "alive": true,
-    "ts": 1798091092.2062256,
-    "rt": 0.125
+    "ts": 1798212990.7007885,
+    "rt": 0.103
   },
   "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_baraem/index.m3u8": {
     "alive": true,
-    "ts": 1798091092.1950471,
-    "rt": 0.126
+    "ts": 1798212990.6858275,
+    "rt": 0.1
   },
   "http://edge02.cdn.omxx.net/live/es/es/unit/axn_hd/index.m3u8": {
     "alive": true,
-    "ts": 1798091091.8340325,
-    "rt": 0.121
+    "ts": 1798212990.35054,
+    "rt": 0.099
   },
   "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_4k_hdr/index.m3u8": {
     "alive": true,
-    "ts": 1798091092.3237631,
-    "rt": 0.125
+    "ts": 1798212990.770471,
+    "rt": 0.102
   },
   "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_drama_hd/index.m3u8": {
     "alive": true,
-    "ts": 1798091092.3316247,
-    "rt": 0.123
+    "ts": 1798212990.7858338,
+    "rt": 0.099
   },
   "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_gourmet_hd/index.m3u8": {
     "alive": true,
-    "ts": 1798091092.3515005,
-    "rt": 0.121
+    "ts": 1798212990.8040442,
+    "rt": 0.102
   },
   "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_1/index.m3u8": {
     "alive": true,
-    "ts": 1798091092.364705,
-    "rt": 0.12
+    "ts": 1798212990.8108485,
+    "rt": 0.104
   },
   "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_2/index.m3u8": {
     "alive": true,
-    "ts": 1798091092.408562,
-    "rt": 0.12
+    "ts": 1798212990.8584626,
+    "rt": 0.102
   },
   "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_3/index.m3u8": {
     "alive": true,
-    "ts": 1798091092.4491723,
-    "rt": 0.125
+    "ts": 1798212990.8726249,
+    "rt": 0.103
   },
   "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_4/index.m3u8": {
     "alive": true,
-    "ts": 1798091092.4551086,
-    "rt": 0.123
+    "ts": 1798212990.8851154,
+    "rt": 0.122
   },
   "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_1/index.m3u8": {
     "alive": true,
-    "ts": 1798091092.468049,
-    "rt": 0.12
+    "ts": 1798212990.906513,
+    "rt": 0.102
   },
   "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8": {
     "alive": true,
-    "ts": 1798091092.4848065,
-    "rt": 0.12
+    "ts": 1798212990.9607909,
+    "rt": 0.102
   },
   "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_2/index.m3u8": {
     "alive": true,
-    "ts": 1798091092.4722767,
-    "rt": 0.121
+    "ts": 1798212990.9153306,
+    "rt": 0.103
   },
   "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8": {
     "alive": true,
-    "ts": 1798091092.5284226,
-    "rt": 0.12
+    "ts": 1798212990.976171,
+    "rt": 0.105
   },
   "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8": {
     "alive": true,
-    "ts": 1798091092.5781083,
-    "rt": 0.124
+    "ts": 1798212991.0070088,
+    "rt": 0.106
   },
   "http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8": {
     "alive": true,
-    "ts": 1798091092.5744298,
-    "rt": 0.129
+    "ts": 1798212990.9786444,
+    "rt": 0.101
   },
   "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_fhd/index.m3u8": {
     "alive": true,
-    "ts": 1798091092.5929868,
-    "rt": 0.121
+    "ts": 1798212991.0182083,
+    "rt": 0.308
   },
   "http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8": {
     "alive": true,
-    "ts": 1798091092.5880842,
-    "rt": 0.123
+    "ts": 1798212991.0111341,
+    "rt": 0.105
   },
   "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_4_fhd/index.m3u8": {
     "alive": true,
-    "ts": 1798091092.604797,
-    "rt": 0.12
+    "ts": 1798212991.0440407,
+    "rt": 0.103
   },
   "http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_3/index.m3u8": {
     "alive": true,
-    "ts": 1798091092.5955274,
-    "rt": 0.12
+    "ts": 1798212991.0397005,
+    "rt": 0.106
   },
   "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_5_fhd/index.m3u8": {
     "alive": true,
-    "ts": 1798091092.6480987,
-    "rt": 0.12
+    "ts": 1798212991.0797024,
+    "rt": 0.099
   },
   "http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_4/index.m3u8": {
     "alive": true,
-    "ts": 1798091092.6155457,
-    "rt": 0.125
+    "ts": 1798212991.0626469,
+    "rt": 0.104
   },
   "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_6_fhd/index.m3u8": {
     "alive": true,
-    "ts": 1798091092.702237,
-    "rt": 0.123
+    "ts": 1798212991.0807812,
+    "rt": 0.103
   },
   "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_fhd/index.m3u8": {
     "alive": true,
-    "ts": 1798091092.7035942,
-    "rt": 0.125
+    "ts": 1798212991.1127396,
+    "rt": 0.099
   },
   "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_8_fhd/index.m3u8": {
     "alive": true,
-    "ts": 1798091092.7111013,
-    "rt": 0.12
+    "ts": 1798212991.1161911,
+    "rt": 0.104
   },
   "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_9_fhd/index.m3u8": {
     "alive": true,
-    "ts": 1798091092.7122731,
-    "rt": 0.124
+    "ts": 1798212991.1457198,
+    "rt": 0.102
   },
   "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_hd/index.m3u8": {
     "alive": true,
-    "ts": 1798091092.7142396,
-    "rt": 0.12
+    "ts": 1798212991.1472414,
+    "rt": 0.102
   },
   "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_1_hd/index.m3u8": {
     "alive": true,
-    "ts": 1798091092.740543,
-    "rt": 0.124
+    "ts": 1798212991.183807,
+    "rt": 0.102
   },
   "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sports_news/index.m3u8": {
     "alive": true,
-    "ts": 1798091092.7330647,
-    "rt": 0.12
+    "ts": 1798212991.1785233,
+    "rt": 0.099
   },
   "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_2_hd/index.m3u8": {
     "alive": true,
-    "ts": 1798091092.7648854,
-    "rt": 0.122
+    "ts": 1798212991.1878476,
+    "rt": 0.102
   },
   "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_3_hd/index.m3u8": {
     "alive": true,
-    "ts": 1798091092.7680461,
-    "rt": 0.12
+    "ts": 1798212991.1952884,
+    "rt": 0.107
   },
   "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_en_hd/index.m3u8": {
     "alive": true,
-    "ts": 1798091092.7156994,
-    "rt": 0.117
+    "ts": 1798212991.1657677,
+    "rt": 0.101
   },
   "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_4_hd/index.m3u8": {
     "alive": true,
-    "ts": 1798091092.801161,
-    "rt": 0.121
+    "ts": 1798212991.2120366,
+    "rt": 0.106
   },
   "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_5_hd/index.m3u8": {
     "alive": true,
-    "ts": 1798091092.8023822,
-    "rt": 0.125
+    "ts": 1798212991.220524,
+    "rt": 0.102
   },
   "http://200.50.155.180:8010/play/animal/index.m3u8": {
     "alive": true,
-    "ts": 1798091091.5810964,
-    "rt": 0.333
+    "ts": 1798212990.153663,
+    "rt": 0.256
   },
   "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_6_hd/index.m3u8": {
     "alive": true,
-    "ts": 1798091092.8251834,
-    "rt": 0.123
+    "ts": 1798212991.2477849,
+    "rt": 0.102
   },
   "https://reflect-tacm.cablecast.tv/live-3/live/stream-1/live.m3u8": {
     "alive": false,
-    "ts": 1798091094.022155,
+    "ts": 1798212992.4749002,
     "rt": 9999
   },
   "https://reflect-creatv.cablecast.tv/live-13/live/stream-1/live.m3u8": {
     "alive": false,
-    "ts": 1798091094.0498958,
+    "ts": 1798212992.4921036,
     "rt": 9999
   },
   "https://reflect-creatv.cablecast.tv/live-19/live/stream-4/live.m3u8": {
     "alive": false,
-    "ts": 1798091094.049907,
+    "ts": 1798212992.4921272,
     "rt": 9999
   },
   "https://reflect-creatv.cablecast.tv/live-14/live/stream-2/live.m3u8": {
     "alive": false,
-    "ts": 1798091094.0499144,
+    "ts": 1798212992.4921384,
     "rt": 9999
   },
   "https://reflect-creatv.cablecast.tv/live-16/live/stream-3/live.m3u8": {
     "alive": false,
-    "ts": 1798091094.0499222,
+    "ts": 1798212992.4921453,
     "rt": 9999
   },
   "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_7_hd/index.m3u8": {
     "alive": true,
-    "ts": 1798091092.8288882,
-    "rt": 0.126
+    "ts": 1798212991.2494044,
+    "rt": 0.102
   },
   "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_8_hd/index.m3u8": {
     "alive": true,
-    "ts": 1798091092.8313987,
-    "rt": 0.121
+    "ts": 1798212991.2665472,
+    "rt": 0.099
   },
   "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_9_hd/index.m3u8": {
     "alive": true,
-    "ts": 1798091092.8330183,
-    "rt": 0.118
+    "ts": 1798212991.277637,
+    "rt": 0.101
   },
   "http://edge02.cdn.omxx.net/live/ru/ru/unit/hollywood_hd/index.m3u8": {
     "alive": true,
-    "ts": 1798091093.2823339,
-    "rt": 0.126
+    "ts": 1798212991.6626604,
+    "rt": 0.099
   },
   "https://pb-aexv6wqzkg929.akamaized.net/ElectricNOW.m3u8": {
     "alive": false,
-    "ts": 1798091095.075322,
+    "ts": 1798212993.5295014,
     "rt": 9999
   },
   "http://185.121.1.163:8083/Avto24/index.m3u8": {
     "alive": true,
-    "ts": 1798091091.8281674,
-    "rt": 0.446
+    "ts": 1798212990.326243,
+    "rt": 0.374
   },
   "http://edge02.cdn.omxx.net/live/it/it/unit/canale-5/index.m3u8": {
     "alive": true,
-    "ts": 1798091093.3373027,
-    "rt": 0.128
+    "ts": 1798212991.7647533,
+    "rt": 0.099
   },
   "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_boomerang_hd/index.m3u8": {
     "alive": true,
-    "ts": 1798091093.4649782,
-    "rt": 0.12
+    "ts": 1798212991.8636544,
+    "rt": 0.099
   },
   "http://edge02.cdn.omxx.net/live/ar/ae/osn/cartoon_network/index.m3u8": {
     "alive": true,
-    "ts": 1798091093.4081063,
-    "rt": 0.125
+    "ts": 1798212991.8190134,
+    "rt": 0.099
   },
   "http://edge02.cdn.omxx.net/live/ar/ae/osn/cinema_2/index.m3u8": {
     "alive": true,
-    "ts": 1798091093.5731215,
-    "rt": 0.118
+    "ts": 1798212992.2758126,
+    "rt": 0.099
   },
   "http://edge02.cdn.omxx.net/live/ar/ae/osn/cinema_1/index.m3u8": {
     "alive": true,
-    "ts": 1798091093.5707753,
-    "rt": 0.126
+    "ts": 1798212992.2681658,
+    "rt": 0.099
   },
   "http://edge02.cdn.omxx.net/live/ar/dz/xx/echoruk/index.m3u8": {
     "alive": true,
-    "ts": 1798091094.7442565,
-    "rt": 0.126
+    "ts": 1798212993.1625721,
+    "rt": 0.099
   },
   "http://edge02.cdn.omxx.net/live/ar/tn/xx/elhiwar_ettounsi/index.m3u8": {
     "alive": true,
-    "ts": 1798091095.0753567,
-    "rt": 0.126
+    "ts": 1798212993.529574,
+    "rt": 0.13
   },
   "http://edge02.cdn.omxx.net/live/ar/ae/osn/fatafeat/index.m3u8": {
     "alive": true,
-    "ts": 1798091095.7309628,
-    "rt": 0.12
+    "ts": 1798212993.9281578,
+    "rt": 0.103
   },
   "http://edge02.cdn.omxx.net/live/ar/ae/osn/fan/index.m3u8": {
     "alive": true,
-    "ts": 1798091095.6643298,
-    "rt": 0.118
+    "ts": 1798212993.8769662,
+    "rt": 0.099
   },
   "http://138.59.177.78:9999/play/a0fx/index.m3u8": {
     "alive": true,
-    "ts": 1798091096.0947838,
-    "rt": 0.141
+    "ts": 1798212994.2146926,
+    "rt": 0.078
   },
   "https://p14.usnlive.com/stream/foxnews.m3u8": {
     "alive": false,
-    "ts": 1798091096.0715182,
+    "ts": 1798212994.155546,
     "rt": 9999
   },
   "http://edge02.cdn.omxx.net/live/ar/tn/xx/hannibal/index.m3u8": {
     "alive": true,
-    "ts": 1798091097.5886343,
-    "rt": 0.121
+    "ts": 1798212995.379817,
+    "rt": 0.102
   },
   "http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_2/index.m3u8": {
     "alive": true,
-    "ts": 1798091099.0746427,
-    "rt": 0.123
+    "ts": 1798212996.9009674,
+    "rt": 0.108
   },
   "http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_3/index.m3u8": {
     "alive": true,
-    "ts": 1798091099.132046,
-    "rt": 0.127
+    "ts": 1798212996.9297674,
+    "rt": 0.104
   },
   "http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_4/index.m3u8": {
     "alive": true,
-    "ts": 1798091099.197473,
-    "rt": 0.123
+    "ts": 1798212997.0012162,
+    "rt": 0.102
   },
   "http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_omid/index.m3u8": {
     "alive": true,
-    "ts": 1798091099.2593896,
-    "rt": 0.128
+    "ts": 1798212997.008747,
+    "rt": 0.127
   },
   "http://38.250.174.39:8199/play/a03i/index.m3u8": {
     "alive": true,
-    "ts": 1798091095.4024482,
-    "rt": 0.324
+    "ts": 1798212993.6599903,
+    "rt": 0.244
   },
   "http://38.250.174.39:8199/play/a01l/index.m3u8": {
     "alive": true,
-    "ts": 1798091095.3391721,
-    "rt": 0.322
+    "ts": 1798212993.6302404,
+    "rt": 0.247
   },
   "http://edge02.cdn.omxx.net/live/it/it/unit/italia-1/index.m3u8": {
     "alive": true,
-    "ts": 1798091099.3877716,
-    "rt": 0.125
+    "ts": 1798212997.0335062,
+    "rt": 0.117
   },
   "http://edge02.cdn.omxx.net/live/it/it/unit/italia-2/index.m3u8": {
     "alive": true,
-    "ts": 1798091099.4646745,
+    "ts": 1798212997.1034145,
     "rt": 0.121
   },
   "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_jeem_hd/index.m3u8": {
     "alive": true,
-    "ts": 1798091099.5855267,
-    "rt": 0.121
+    "ts": 1798212997.1773553,
+    "rt": 0.111
   },
   "http://edge02.cdn.omxx.net/live/it/it/unit/k2/index.m3u8": {
     "alive": true,
-    "ts": 1798091099.6056576,
-    "rt": 0.126
+    "ts": 1798212997.224778,
+    "rt": 0.109
   },
   "http://edge02.cdn.omxx.net/live/se/se/unit/kanal_5/index.m3u8": {
     "alive": true,
-    "ts": 1798091099.7313967,
-    "rt": 0.126
+    "ts": 1798212997.318247,
+    "rt": 0.134
   },
   "http://edge02.cdn.omxx.net/live/se/se/unit/kanal_9/index.m3u8": {
     "alive": true,
-    "ts": 1798091099.7526703,
-    "rt": 0.121
+    "ts": 1798212997.3334153,
+    "rt": 0.117
   },
   "http://edge02.cdn.omxx.net/live/ar/bh/xx/lualua/index.m3u8": {
     "alive": true,
-    "ts": 1798091102.625762,
-    "rt": 0.121
+    "ts": 1798212999.2462337,
+    "rt": 0.099
   },
   "http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_3/index.m3u8": {
     "alive": true,
-    "ts": 1798091103.1659594,
-    "rt": 0.121
+    "ts": 1798212999.7041068,
+    "rt": 0.099
   },
   "https://reflect-monroe-public-access.cablecast.tv/live-4/live/stream-2/live.m3u8": {
     "alive": false,
-    "ts": 1798091107.4036474,
+    "ts": 1798213002.85764,
     "rt": 9999
   },
   "https://reflect-monroe-public-access.cablecast.tv/live-3/live/stream-1/live.m3u8": {
     "alive": false,
-    "ts": 1798091107.4036644,
+    "ts": 1798213002.857649,
     "rt": 9999
   },
   "http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_max/index.m3u8": {
     "alive": true,
-    "ts": 1798091103.2868762,
-    "rt": 0.121
+    "ts": 1798212999.8030736,
+    "rt": 0.099
   },
   "http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_elife/index.m3u8": {
     "alive": true,
-    "ts": 1798091103.4082155,
-    "rt": 0.121
+    "ts": 1798212999.8357806,
+    "rt": 0.1
   },
   "http://185.121.1.163:8083/Kinopremyera/index.m3u8": {
     "alive": true,
-    "ts": 1798091099.9101393,
-    "rt": 0.223
+    "ts": 1798212997.469867,
+    "rt": 0.187
   },
   "http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_power/index.m3u8": {
     "alive": true,
-    "ts": 1798091103.4163687,
-    "rt": 0.125
+    "ts": 1798212999.9025414,
+    "rt": 0.099
   },
   "https://jmp2.uk/plu-60e5ea9a9bb4200008376f76.m3u8": {
     "alive": false,
-    "ts": 1798091107.6425886,
+    "ts": 1798213003.0993679,
     "rt": 9999
   },
   "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_four/live.livx/playlist.m3u8": {
     "alive": true,
-    "ts": 1798091092.2607477,
-    "rt": 1.311
+    "ts": 1798212990.7337918,
+    "rt": 0.86
   },
   "http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_variety/index.m3u8": {
     "alive": true,
-    "ts": 1798091103.5289326,
-    "rt": 0.121
+    "ts": 1798212999.9355276,
+    "rt": 0.099
   },
   "http://edge02.cdn.omxx.net/live/pl/pl/unit/nuta_tv/index.m3u8": {
     "alive": true,
-    "ts": 1798091107.8452992,
-    "rt": 0.122
+    "ts": 1798213003.5771892,
+    "rt": 0.099
   },
   "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_nat_geo_wild_hd/index.m3u8": {
     "alive": true,
-    "ts": 1798091109.296968,
-    "rt": 0.121
+    "ts": 1798213005.4369955,
+    "rt": 0.131
   },
   "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_nat_geographic_hd/index.m3u8": {
     "alive": true,
-    "ts": 1798091109.1289945,
-    "rt": 0.121
+    "ts": 1798213005.2313085,
+    "rt": 0.119
   },
   "http://edge02.cdn.omxx.net/live/it/it/unit/nickelodeon/index.m3u8": {
     "alive": true,
-    "ts": 1798091109.5740438,
-    "rt": 0.121
+    "ts": 1798213005.7563097,
+    "rt": 0.108
   },
   "http://edge02.cdn.omxx.net/live/es/es/unit/nickelodeon/index.m3u8": {
     "alive": true,
-    "ts": 1798091109.5896916,
-    "rt": 0.126
+    "ts": 1798213005.8644235,
+    "rt": 0.119
   },
   "http://185.121.1.163:8083/MuzhskoeKino/index.m3u8": {
     "alive": true,
-    "ts": 1798091108.261887,
-    "rt": 0.226
+    "ts": 1798213003.9012892,
+    "rt": 0.188
   },
   "http://185.121.1.163:8083/Kinosemya/index.m3u8": {
     "alive": true,
-    "ts": 1798091100.1329122,
-    "rt": 0.223
+    "ts": 1798212997.6573312,
+    "rt": 0.188
   },
   "http://edge02.cdn.omxx.net/live/ar/ae/osn/movies_Family/index.m3u8": {
     "alive": true,
-    "ts": 1798091110.3317559,
-    "rt": 0.126
+    "ts": 1798213006.5059628,
+    "rt": 0.1
   },
   "http://edge02.cdn.omxx.net/live/ar/ae/osn/mezze/index.m3u8": {
     "alive": true,
-    "ts": 1798091110.3519888,
-    "rt": 0.124
+    "ts": 1798213006.6055884,
+    "rt": 0.099
   },
   "http://edge02.cdn.omxx.net/live/ar/ae/osn/movies_action/index.m3u8": {
     "alive": true,
-    "ts": 1798091110.449785,
-    "rt": 0.118
+    "ts": 1798213006.68592,
+    "rt": 0.1
   },
   "http://edge02.cdn.omxx.net/live/ar/ae/osn/movies_hollywood/index.m3u8": {
     "alive": true,
-    "ts": 1798091110.4573796,
-    "rt": 0.125
+    "ts": 1798213006.7045226,
+    "rt": 0.098
   },
   "http://185.121.1.163:8083/Kinouzhas/index.m3u8": {
     "alive": true,
-    "ts": 1798091100.3711364,
-    "rt": 0.45
+    "ts": 1798212997.9597135,
+    "rt": 0.374
   },
   "http://edge02.cdn.omxx.net/live/ar/ae/osn/crime/index.m3u8": {
     "alive": true,
-    "ts": 1798091110.4764626,
-    "rt": 0.122
+    "ts": 1798213006.738541,
+    "rt": 0.102
   },
   "http://edge02.cdn.omxx.net/live/ar/ae/osn/showcase/index.m3u8": {
     "alive": true,
-    "ts": 1798091110.5483541,
-    "rt": 0.124
+    "ts": 1798213006.7856622,
+    "rt": 0.122
   },
   "http://edge02.cdn.omxx.net/live/ar/ae/osn/showcase_classics/index.m3u8": {
     "alive": true,
-    "ts": 1798091110.5675607,
-    "rt": 0.118
+    "ts": 1798213006.8027184,
+    "rt": 0.1
   },
   "http://edge02.cdn.omxx.net/live/ar/ae/osn/yahala/index.m3u8": {
     "alive": true,
-    "ts": 1798091110.5828888,
-    "rt": 0.126
+    "ts": 1798213006.8410203,
+    "rt": 0.103
   },
   "http://edge02.cdn.omxx.net/live/ar/ae/osn/yahala_bil_arabi/index.m3u8": {
     "alive": true,
-    "ts": 1798091110.5984735,
-    "rt": 0.12
+    "ts": 1798213006.8734133,
+    "rt": 0.103
   },
   "http://edge02.cdn.omxx.net/live/pl/pl/unit/paramount_channel_hd/index.m3u8": {
     "alive": true,
-    "ts": 1798091110.6857853,
-    "rt": 0.118
+    "ts": 1798213006.9083116,
+    "rt": 0.099
   },
   "http://edge02.cdn.omxx.net/live/pl/pl/unit/polonia_1/index.m3u8": {
     "alive": true,
-    "ts": 1798091111.083422,
-    "rt": 0.119
+    "ts": 1798213007.3449965,
+    "rt": 0.1
   },
   "http://edge02.cdn.omxx.net/live/ro/ro/unit/prima_sport_5/index.m3u8": {
     "alive": true,
-    "ts": 1798091111.202731,
-    "rt": 0.118
+    "ts": 1798213007.3665185,
+    "rt": 0.102
   },
   "http://edge02.cdn.omxx.net/live/ro/ro/unit/pro_cinema/index.m3u8": {
     "alive": true,
-    "ts": 1798091111.3211873,
-    "rt": 0.119
+    "ts": 1798213007.3923023,
+    "rt": 0.102
   },
   "http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-3/index.m3u8": {
     "alive": true,
-    "ts": 1798091111.714847,
-    "rt": 0.118
+    "ts": 1798213007.4949713,
+    "rt": 0.103
   },
   "http://edge02.cdn.omxx.net/live/it/it/unit/rai-5/index.m3u8": {
     "alive": true,
-    "ts": 1798091113.0161073,
-    "rt": 0.119
+    "ts": 1798213008.1784222,
+    "rt": 0.103
   },
   "http://edge02.cdn.omxx.net/live/it/it/unit/rai-movie/index.m3u8": {
     "alive": true,
-    "ts": 1798091113.0903475,
-    "rt": 0.122
+    "ts": 1798213008.1834662,
+    "rt": 0.129
   },
   "http://edge02.cdn.omxx.net/live/it/it/unit/rai-news-24/index.m3u8": {
     "alive": true,
-    "ts": 1798091113.1348674,
-    "rt": 0.119
+    "ts": 1798213008.1887248,
+    "rt": 0.11
   },
   "http://edge02.cdn.omxx.net/live/it/it/unit/rai-premium/index.m3u8": {
     "alive": true,
-    "ts": 1798091113.1896386,
-    "rt": 0.126
+    "ts": 1798213008.2813334,
+    "rt": 0.116
   },
   "http://edge02.cdn.omxx.net/live/it/it/unit/rai-sport/index.m3u8": {
     "alive": true,
-    "ts": 1798091113.2120605,
-    "rt": 0.121
+    "ts": 1798213008.298997,
+    "rt": 0.1
   },
   "http://edge02.cdn.omxx.net/live/it/it/unit/rai-yoyo/index.m3u8": {
     "alive": true,
-    "ts": 1798091113.222288,
-    "rt": 0.123
+    "ts": 1798213008.3116403,
+    "rt": 0.098
   },
   "https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/playlist.m3u8": {
     "alive": true,
-    "ts": 1798091093.3956451,
-    "rt": 0.654
+    "ts": 1798212991.7832322,
+    "rt": 0.493
   },
   "http://edge02.cdn.omxx.net/live/ru/ru/unit/rossiya_1_hd/index.m3u8": {
     "alive": true,
-    "ts": 1798091113.7724304,
-    "rt": 0.124
+    "ts": 1798213008.8280048,
+    "rt": 0.116
   },
   "https://cdn-1.netplaygo.com.br/DISCOVERY_KIDS/playlist.m3u8": {
     "alive": true,
-    "ts": 1798091094.35001,
-    "rt": 0.179
+    "ts": 1798212992.68409,
+    "rt": 0.142
   },
   "https://cdn-1.netplaygo.com.br/CARTOONITO/playlist.m3u8": {
     "alive": true,
-    "ts": 1798091093.4121094,
-    "rt": 0.64
+    "ts": 1798212991.8209848,
+    "rt": 0.5
   },
   "http://edge02.cdn.omxx.net/live/it/it/unit/sky-cinema-drama/index.m3u8": {
     "alive": true,
-    "ts": 1798091114.2398396,
-    "rt": 0.125
+    "ts": 1798213009.4336836,
+    "rt": 0.109
   },
   "http://edge02.cdn.omxx.net/live/it/it/unit/sky-cinema-comedy/index.m3u8": {
     "alive": true,
-    "ts": 1798091114.236176,
-    "rt": 0.121
+    "ts": 1798213009.3764644,
+    "rt": 0.125
   },
   "http://edge02.cdn.omxx.net/live/it/it/unit/sky-arte/index.m3u8": {
     "alive": true,
-    "ts": 1798091114.1452224,
-    "rt": 0.124
+    "ts": 1798213009.2877011,
+    "rt": 0.146
   },
   "http://edge02.cdn.omxx.net/live/it/it/unit/sky-documentaries/index.m3u8": {
     "alive": true,
-    "ts": 1798091114.3069706,
-    "rt": 0.118
+    "ts": 1798213009.5017242,
+    "rt": 0.138
   },
   "http://edge02.cdn.omxx.net/live/it/it/unit/sky-investigation/index.m3u8": {
     "alive": true,
-    "ts": 1798091114.35695,
-    "rt": 0.121
+    "ts": 1798213009.5430474,
+    "rt": 0.132
   },
   "http://edge02.cdn.omxx.net/live/it/it/unit/sky-crime/index.m3u8": {
     "alive": true,
-    "ts": 1798091114.2692795,
-    "rt": 0.124
+    "ts": 1798213009.4690125,
+    "rt": 0.12
   },
   "http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-2/index.m3u8": {
     "alive": true,
-    "ts": 1798091114.3936698,
-    "rt": 0.125
+    "ts": 1798213009.639984,
+    "rt": 0.117
   },
   "http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-1/index.m3u8": {
     "alive": true,
-    "ts": 1798091114.365396,
-    "rt": 0.127
+    "ts": 1798213009.589445,
+    "rt": 0.113
   },
   "http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-4/index.m3u8": {
     "alive": true,
-    "ts": 1798091114.4253883,
-    "rt": 0.118
+    "ts": 1798213009.6750386,
+    "rt": 0.115
   },
   "http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-5/index.m3u8": {
     "alive": true,
-    "ts": 1798091114.4779062,
-    "rt": 0.121
+    "ts": 1798213009.702996,
+    "rt": 0.104
   },
   "http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-10/index.m3u8": {
     "alive": true,
-    "ts": 1798091114.48625,
-    "rt": 0.125
+    "ts": 1798213009.7573261,
+    "rt": 0.111
   },
   "http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-16/index.m3u8": {
     "alive": true,
-    "ts": 1798091114.4925935,
-    "rt": 0.125
+    "ts": 1798213009.7898772,
+    "rt": 0.114
   },
   "http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-max/index.m3u8": {
     "alive": true,
-    "ts": 1798091114.5988162,
-    "rt": 0.121
+    "ts": 1798213009.9037526,
+    "rt": 0.112
   },
   "http://200.59.191.177:8000/play/a0lf/index.m3u8": {
     "alive": true,
-    "ts": 1798091114.0126135,
-    "rt": 0.227
+    "ts": 1798213009.2320375,
+    "rt": 0.144
   },
   "http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-18/index.m3u8": {
     "alive": true,
-    "ts": 1798091114.518727,
-    "rt": 0.123
+    "ts": 1798213009.807103,
+    "rt": 0.114
   },
   "http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-moto-gp/index.m3u8": {
     "alive": true,
-    "ts": 1798091114.6023455,
-    "rt": 0.121
+    "ts": 1798213009.9216514,
+    "rt": 0.102
   },
   "http://edge02.cdn.omxx.net/live/it/it/unit/sky-serie/index.m3u8": {
     "alive": true,
-    "ts": 1798091114.5435827,
-    "rt": 0.118
+    "ts": 1798213009.8680713,
+    "rt": 0.116
   },
   "http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8": {
     "alive": true,
-    "ts": 1798091114.6111362,
-    "rt": 0.125
+    "ts": 1798213009.9728827,
+    "rt": 0.137
   },
   "http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-uno/index.m3u8": {
     "alive": true,
-    "ts": 1798091114.617805,
-    "rt": 0.13
+    "ts": 1798213009.984405,
+    "rt": 0.11
   },
   "http://edge02.cdn.omxx.net/live/ar/sd/xx/ssbc/index.m3u8": {
     "alive": true,
-    "ts": 1798091114.8128884,
-    "rt": 0.128
+    "ts": 1798213010.244516,
+    "rt": 0.103
   },
   "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_star_movies_hd/index.m3u8": {
     "alive": true,
-    "ts": 1798091114.9333613,
-    "rt": 0.125
+    "ts": 1798213010.3180583,
+    "rt": 0.1
   },
   "http://edge02.cdn.omxx.net/live/ar/sd/xx/sudan/index.m3u8": {
     "alive": true,
-    "ts": 1798091115.2078166,
-    "rt": 0.125
+    "ts": 1798213010.5752742,
+    "rt": 0.099
   },
   "https://p-tr1.planetcast.in/B4U_Bhojpuri/master.m3u8": {
     "alive": true,
-    "ts": 1798091091.941812,
-    "rt": 1.61
+    "ts": 1798212990.4498298,
+    "rt": 1.141
   },
   "http://edge02.cdn.omxx.net/live/se/se/unit/svt_1/index.m3u8": {
     "alive": true,
-    "ts": 1798091115.236941,
-    "rt": 0.126
+    "ts": 1798213010.8020842,
+    "rt": 0.1
   },
   "http://edge02.cdn.omxx.net/live/ar/sy/xx/syria_news/index.m3u8": {
     "alive": true,
-    "ts": 1798091115.2785864,
-    "rt": 0.121
+    "ts": 1798213010.8494358,
+    "rt": 0.102
   },
   "http://edge02.cdn.omxx.net/live/se/se/unit/svt_2/index.m3u8": {
     "alive": true,
-    "ts": 1798091115.2671587,
-    "rt": 0.121
+    "ts": 1798213010.8321917,
+    "rt": 0.103
   },
   "http://edge02.cdn.omxx.net/live/es/es/unit/tcm/index.m3u8": {
     "alive": true,
-    "ts": 1798091115.388639,
-    "rt": 0.122
+    "ts": 1798213011.1941845,
+    "rt": 0.103
   },
   "http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_tamasha/index.m3u8": {
     "alive": true,
-    "ts": 1798091115.3629851,
-    "rt": 0.128
+    "ts": 1798213010.95208,
+    "rt": 0.104
   },
   "http://edge02.cdn.omxx.net/live/ar/sd/xx/tayba_tv/index.m3u8": {
     "alive": true,
-    "ts": 1798091115.3647108,
-    "rt": 0.125
+    "ts": 1798213011.0568295,
+    "rt": 0.103
   },
   "http://edge02.cdn.omxx.net/live/ua/ua/unit/tet/index.m3u8": {
     "alive": true,
-    "ts": 1798091115.8912356,
-    "rt": 0.129
+    "ts": 1798213011.6367304,
+    "rt": 0.115
   },
   "http://edge02.cdn.omxx.net/live/ar/tn/xx/telvza/index.m3u8": {
     "alive": true,
-    "ts": 1798091115.8746023,
-    "rt": 0.121
+    "ts": 1798213011.6329126,
+    "rt": 0.102
   },
   "https://amg00426-lds-amg00426c11-rakuten-uk-3888.playouts.now.amagi.tv/playlist.m3u8": {
     "alive": true,
-    "ts": 1798091115.9505544,
-    "rt": 0.162
+    "ts": 1798213011.704668,
+    "rt": 0.152
   },
   "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_travel_hd/index.m3u8": {
     "alive": true,
-    "ts": 1798091116.3415685,
-    "rt": 0.126
+    "ts": 1798213012.1207495,
+    "rt": 0.102
   },
   "http://edge02.cdn.omxx.net/live/ar/tn/xx/tunisna/index.m3u8": {
     "alive": true,
-    "ts": 1798091116.352295,
-    "rt": 0.13
+    "ts": 1798213012.203372,
+    "rt": 0.103
   },
   "http://edge02.cdn.omxx.net/live/no/no/unit/c_more_hits_hd/index.m3u8": {
     "alive": true,
-    "ts": 1798091116.4676635,
-    "rt": 0.126
+    "ts": 1798213012.2332656,
+    "rt": 0.104
   },
   "http://edge02.cdn.omxx.net/live/se/se/unit/tv4_sport_live_1/index.m3u8": {
     "alive": true,
-    "ts": 1798091116.4827857,
-    "rt": 0.121
+    "ts": 1798213012.273406,
+    "rt": 0.099
   },
   "http://edge02.cdn.omxx.net/live/se/se/unit/tv4_sport_live_2/index.m3u8": {
     "alive": true,
-    "ts": 1798091116.5427217,
-    "rt": 0.125
+    "ts": 1798213012.3040113,
+    "rt": 0.1
   },
   "http://edge02.cdn.omxx.net/live/se/se/unit/c_more_live_3/index.m3u8": {
     "alive": true,
-    "ts": 1798091116.5932715,
-    "rt": 0.126
+    "ts": 1798213012.306017,
+    "rt": 0.102
   },
   "http://edge02.cdn.omxx.net/live/se/se/unit/c_more_live_4/index.m3u8": {
     "alive": true,
-    "ts": 1798091116.6038651,
-    "rt": 0.121
+    "ts": 1798213012.3111844,
+    "rt": 0.102
   },
   "http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_golf/index.m3u8": {
     "alive": true,
-    "ts": 1798091117.229456,
-    "rt": 0.121
+    "ts": 1798213012.850892,
+    "rt": 0.104
   },
   "http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_motor/index.m3u8": {
     "alive": true,
-    "ts": 1798091117.2372022,
-    "rt": 0.126
+    "ts": 1798213012.8946502,
+    "rt": 0.103
   },
   "http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_vinter/index.m3u8": {
     "alive": true,
-    "ts": 1798091117.3507082,
-    "rt": 0.14
+    "ts": 1798213012.9137235,
+    "rt": 0.099
   },
   "https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=37": {
     "alive": true,
-    "ts": 1798091116.1127975,
-    "rt": 0.266
+    "ts": 1798213011.9942615,
+    "rt": 0.153
   },
   "http://edge02.cdn.omxx.net/live/ru/ru/unit/tv1000_action_hd/index.m3u8": {
     "alive": true,
-    "ts": 1798091117.5579731,
-    "rt": 0.122
+    "ts": 1798213013.0983734,
+    "rt": 0.099
   },
   "http://edge02.cdn.omxx.net/live/ar/ye/xx/sheba/index.m3u8": {
     "alive": true,
-    "ts": 1798091117.9508812,
-    "rt": 0.121
+    "ts": 1798213013.4496572,
+    "rt": 0.112
   },
   "http://38.250.174.39:8199/play/a03b/index.m3u8": {
     "alive": true,
-    "ts": 1798091116.0187883,
-    "rt": 0.322
+    "ts": 1798213011.8541539,
+    "rt": 0.245
   },
   "http://185.121.1.163:8083/TV1000/index.m3u8": {
     "alive": true,
-    "ts": 1798091117.5362117,
-    "rt": 0.451
+    "ts": 1798213013.0410516,
+    "rt": 0.375
   },
   "http://185.121.1.163:8083/TV1000RusskoeKino/index.m3u8": {
     "alive": true,
-    "ts": 1798091117.5948112,
-    "rt": 0.445
+    "ts": 1798213013.1142323,
+    "rt": 0.375
   },
   "http://38.250.174.39:8199/play/a03u/index.m3u8": {
     "alive": false,
-    "ts": 1798091117.679712,
+    "ts": 1798213013.1977665,
     "rt": 9999
   },
   "https://planeta.mediacdn.ru/cdn/tnvplanet/playlist.m3u8": {
     "alive": true,
-    "ts": 1798091116.0417018,
-    "rt": 1.98
+    "ts": 1798213011.8588357,
+    "rt": 1.612
   },
   "http://31.148.48.15/365_dney/index.m3u8": {
     "alive": false,
-    "ts": 1798091090.7828853,
+    "ts": 1798212989.5860937,
     "rt": 9999
   },
   "http://31.148.48.15/Bridge_TV_Classic/index.m3u8": {
     "alive": false,
-    "ts": 1798091092.8868601,
+    "ts": 1798212991.3267133,
     "rt": 9999
   },
   "http://31.148.48.15/Zee_TV_Russia/index.m3u8": {
     "alive": false,
-    "ts": 1798091098.916577,
+    "ts": 1798212996.2923417,
     "rt": 9999
   },
   "http://31.148.48.15/Istoriya/index.m3u8": {
     "alive": false,
-    "ts": 1798091099.320383,
+    "ts": 1798212997.0230708,
     "rt": 9999
   },
   "https://streams.adapto.kz/hls/live/31kz/main_stream.m3u8": {
     "alive": false,
-    "ts": 1798091090.779768,
+    "ts": 1798212989.562186,
     "rt": 9999
   },
   "http://31.148.48.15/Multilandiya/index.m3u8": {
     "alive": false,
-    "ts": 1798091107.7366257,
+    "ts": 1798213003.1321206,
     "rt": 9999
   },
   "ch1-179797287.ts?ctyun_app=wjtv&ctyun_stream=ch1&ctyun_rate=0.000": {
@@ -92548,5 +92548,60 @@
     "alive": true,
     "ts": 1798176492.3022845,
     "rt": 0.116
+  },
+  "ch1-179820545.ts?ctyun_app=wjtv&ctyun_stream=ch1&ctyun_rate=0.000": {
+    "alive": false,
+    "ts": 1798212989.5197005,
+    "rt": 9999
+  },
+  "ch1-179820547.ts?ctyun_app=wjtv&ctyun_stream=ch1&ctyun_rate=0.000": {
+    "alive": false,
+    "ts": 1798212989.536249,
+    "rt": 9999
+  },
+  "ch1-179820546.ts?ctyun_app=wjtv&ctyun_stream=ch1&ctyun_rate=0.000": {
+    "alive": false,
+    "ts": 1798212989.535657,
+    "rt": 9999
+  },
+  "https://streaming.onnethn.com/TNH/index.m3u8": {
+    "alive": true,
+    "ts": 1798212991.5909004,
+    "rt": 0.201
+  },
+  "https://streaming.onnethn.com/DTV/index.m3u8": {
+    "alive": true,
+    "ts": 1798212993.0298715,
+    "rt": 0.152
+  },
+  "http://70.39.201.210/gatt/?id=gat%3A%3Acccm": {
+    "alive": true,
+    "ts": 1798212992.046157,
+    "rt": 2.964
+  },
+  "http://45.251.32.131:8096/TLC/index.m3u8": {
+    "alive": true,
+    "ts": 1798213011.7517369,
+    "rt": 0.452
+  },
+  "https://streaming.onnethn.com/TSI/index.m3u8": {
+    "alive": true,
+    "ts": 1798213012.1480546,
+    "rt": 0.156
+  },
+  "http://45.251.32.131:8096/TLC_HD/index.m3u8": {
+    "alive": true,
+    "ts": 1798213011.7893887,
+    "rt": 0.546
+  },
+  "https://streaming.onnethn.com/TV_CHILE/index.m3u8": {
+    "alive": true,
+    "ts": 1798213012.4087648,
+    "rt": 0.046
+  },
+  "https://oqgdro3xd4rm-hls-live.5centscdn.com/WaffiTVlive/bee606369574f5d5b051ed5399091798.sdp/playlist.m3u8": {
+    "alive": true,
+    "ts": 1798213013.1842384,
+    "rt": 0.401
   }
 }
