@@ -28431,8 +28431,8 @@
   },
   "http://fa.imamhossaintv.com/live/ih1.m3u8": {
     "alive": true,
-    "ts": 1796976446.380325,
-    "rt": 0.599
+    "ts": 1798348207.4586558,
+    "rt": 1.049
   },
   "http://en.imamhossaintv.com/live/ih3.m3u8": {
     "alive": true,
@@ -90211,8 +90211,8 @@
   },
   "https://radioticino.com/tv.m3u8": {
     "alive": true,
-    "ts": 1797829043.1545088,
-    "rt": 0.798
+    "ts": 1798348207.4777608,
+    "rt": 0.819
   },
   "http://edge02.cdn.omxx.net/live/en/us/unit/starz_encore/index.m3u8": {
     "alive": true,
@@ -93327,6 +93327,141 @@
   "ch1-179829757.ts?ctyun_app=wjtv&ctyun_stream=ch1&ctyun_rate=0.000": {
     "alive": false,
     "ts": 1798315226.7153149,
+    "rt": 9999
+  },
+  "https://hlspackager.akamaized.net/live/DB/0413_GOD_TV/HLS/0413_GOD_TV.m3u8": {
+    "alive": false,
+    "ts": 1798348207.455764,
+    "rt": 9999
+  },
+  "https://hlspackager.akamaized.net/live/DB/KICC_TV/HLS/KICC_TV.m3u8": {
+    "alive": false,
+    "ts": 1798348207.4610515,
+    "rt": 9999
+  },
+  "ch1-179832707.ts?ctyun_app=wjtv&ctyun_stream=ch1&ctyun_rate=0.000": {
+    "alive": false,
+    "ts": 1798348207.373201,
+    "rt": 9999
+  },
+  "ch1-179832708.ts?ctyun_app=wjtv&ctyun_stream=ch1&ctyun_rate=0.000": {
+    "alive": false,
+    "ts": 1798348207.3790543,
+    "rt": 9999
+  },
+  "ch1-179832709.ts?ctyun_app=wjtv&ctyun_stream=ch1&ctyun_rate=0.000": {
+    "alive": false,
+    "ts": 1798348207.3842795,
+    "rt": 9999
+  },
+  "https://live77cdn2.antenaplay.ro/live2_sdi03/live2_sdi03.m3u8": {
+    "alive": true,
+    "ts": 1798348207.4462576,
+    "rt": 0.117
+  },
+  "https://hzbq8pjnoxu7ez0.wcetv.com/hls/master-ttvnews.m3u8": {
+    "alive": true,
+    "ts": 1798348207.493039,
+    "rt": 0.106
+  },
+  "http://edge02.cdn.omxx.net/live/pl/pl/unit/comedy_central_fhd/index.m3u8": {
+    "alive": true,
+    "ts": 1798348207.4483967,
+    "rt": 0.357
+  },
+  "http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_football/index.m3u8": {
+    "alive": true,
+    "ts": 1798348207.4984367,
+    "rt": 0.309
+  },
+  "https://channels.trace.plus/Traceprod/TRACE_CHRISTMAS_hd/index.m3u8": {
+    "alive": false,
+    "ts": 1798348207.4907506,
+    "rt": 9999
+  },
+  "http://edge02.cdn.omxx.net/live/ar/tn/xx/nessma_ejdida/index.m3u8": {
+    "alive": true,
+    "ts": 1798348207.4696424,
+    "rt": 0.342
+  },
+  "http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_extra/index.m3u8": {
+    "alive": true,
+    "ts": 1798348207.497708,
+    "rt": 0.315
+  },
+  "http://edge02.cdn.omxx.net/live/in/in/zee/zee_bangla_cinema/index.m3u8": {
+    "alive": true,
+    "ts": 1798348207.5047407,
+    "rt": 0.308
+  },
+  "http://edge02.cdn.omxx.net/live/ar/tn/xx/alinsen/index.m3u8": {
+    "alive": true,
+    "ts": 1798348207.4223688,
+    "rt": 0.391
+  },
+  "http://edge02.cdn.omxx.net/live/pl/pl/mtv/mtv_polska_hd/index.m3u8": {
+    "alive": true,
+    "ts": 1798348207.4654634,
+    "rt": 0.349
+  },
+  "http://edge02.cdn.omxx.net/live/ar/eg/xx/zee_alwan_egypt/index.m3u8": {
+    "alive": true,
+    "ts": 1798348207.5019705,
+    "rt": 0.321
+  },
+  "http://edge02.cdn.omxx.net/live/ua/ua/unit/sport_1/index.m3u8": {
+    "alive": true,
+    "ts": 1798348207.4826639,
+    "rt": 0.342
+  },
+  "http://edge02.cdn.omxx.net/live/in/in/zee/zee_bollywood/index.m3u8": {
+    "alive": true,
+    "ts": 1798348207.5628514,
+    "rt": 0.301
+  },
+  "http://edge02.cdn.omxx.net/live/in/in/zee/zee_classic/index.m3u8": {
+    "alive": true,
+    "ts": 1798348207.5994713,
+    "rt": 0.302
+  },
+  "http://edge02.cdn.omxx.net/live/in/in/zee/zee_talkies/index.m3u8": {
+    "alive": true,
+    "ts": 1798348207.8059776,
+    "rt": 0.152
+  },
+  "http://edge02.cdn.omxx.net/live/in/in/zee/zee_tv/index.m3u8": {
+    "alive": true,
+    "ts": 1798348207.8071263,
+    "rt": 0.152
+  },
+  "https://streaming.onnethn.com/TNT_SPORTS/index.m3u8": {
+    "alive": true,
+    "ts": 1798348207.487904,
+    "rt": 0.579
+  },
+  "https://streaming.onnethn.com/UNIMAS/index.m3u8": {
+    "alive": true,
+    "ts": 1798348207.4965243,
+    "rt": 0.571
+  },
+  "https://streaming.onnethn.com/HBO2/playlist.m3u8": {
+    "alive": true,
+    "ts": 1798348207.4564378,
+    "rt": 0.613
+  },
+  "https://streaming.onnethn.com/TNT_SERIES/index.m3u8": {
+    "alive": true,
+    "ts": 1798348207.4869633,
+    "rt": 0.586
+  },
+  "https://live.artidijitalmedya.com/artidijital_kozatv/kozatv/chunks.m3u8": {
+    "alive": true,
+    "ts": 1798348207.461374,
+    "rt": 1.21
+  },
+  "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F426276697": {
+    "alive": false,
+    "ts": 1798348207.4749393,
     "rt": 9999
   }
 }
