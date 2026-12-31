@@ -1,12 +1,12 @@
 {
-  "total": 12760,
-  "alive": 7934,
+  "total": 12771,
+  "alive": 7961,
   "cn_channels": 150,
   "foreign_channels": 150,
   "total_output": 300,
-  "dead": 4826,
-  "duration": 18.3,
-  "timestamp": "2026-12-31 05:58:19",
+  "dead": 4810,
+  "duration": 222.7,
+  "timestamp": "2026-12-31 13:51:53",
   "fastest_cn": "ABTV Bariloche",
   "fastest_foreign": "A&R Canal (720p)"
 }
