@@ -1,12 +1,12 @@
 {
-  "total": 12765,
-  "alive": 7904,
+  "total": 12770,
+  "alive": 5812,
   "cn_channels": 150,
   "foreign_channels": 150,
   "total_output": 300,
-  "dead": 4861,
-  "duration": 527.8,
-  "timestamp": "2027-01-01 14:18:02",
-  "fastest_cn": "ABTV Bariloche",
-  "fastest_foreign": "A News (1080p)"
+  "dead": 3756,
+  "duration": 1216.0,
+  "timestamp": "2027-01-02 00:50:48",
+  "fastest_cn": "BTV (Hungary) (360p)",
+  "fastest_foreign": "5AAB TV (720p) [Not 24/7]"
 }
